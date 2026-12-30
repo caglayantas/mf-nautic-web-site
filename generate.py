@@ -136,7 +136,7 @@ def HEADER(depth, active=""):
               </ul>
             </div>
           </li>
-          <li><a class="nav-link" href="%s" data-i18n="nav.docs">Teknik Dökümanlar</a></li>
+          <li><a class="nav-link" href="%s" data-i18n="nav.docs">Teknik Dokümanlar</a></li>
           <li><a class="nav-link" href="%s" data-i18n="nav.about">Hakkımızda</a></li>
           <li><a class="nav-link" href="%s" data-i18n="nav.contact">İletişim</a></li>
         </ul>
@@ -173,7 +173,6 @@ def FOOTER(depth):
           <div class="footer-social">
             <a href="https://wa.me/905414558005" target="_blank" rel="noopener" aria-label="WhatsApp">%s</a>
             <a href="#" aria-label="Instagram">%s</a>
-            <a href="#" aria-label="LinkedIn">%s</a>
           </div>
         </div>
         <div class="footer-col">
@@ -186,7 +185,7 @@ def FOOTER(depth):
           <h4 data-i18n="footer.company">Kurumsal</h4>
           <ul>
             <li><a href="%s" data-i18n="footer.company.about">Hakkımızda</a></li>
-            <li><a href="%s" data-i18n="footer.company.docs">Teknik Dökümanlar</a></li>
+            <li><a href="%s" data-i18n="footer.company.docs">Teknik Dokümanlar</a></li>
             <li><a href="%s#bayilik" data-i18n="footer.company.dealers">Bayilik Başvurusu</a></li>
             <li><a href="%s" data-i18n="footer.company.contact">İletişim</a></li>
           </ul>
@@ -211,7 +210,7 @@ def FOOTER(depth):
   </footer>
   <a href="https://wa.me/905414558005" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">%s</a>""" % (
         depth, depth,
-        icon("whatsapp"), icon("instagram"), icon("linkedin"),
+        icon("whatsapp"), icon("instagram"),
         cats,
         d(depth,"hakkimizda.html"), d(depth,"dokumanlar.html"), d(depth,"hakkimizda.html"), d(depth,"iletisim.html"),
         icon("map-pin"), icon("phone"), icon("mail"),
@@ -666,7 +665,7 @@ def build_category(slug, cat_key, cat_icon, tr_title, en_title, tr_intro, en_int
           <p data-i18n="catp.cta.desc">Bu kategorideki ürünlerin güncel teknik veri formları için bize ulaşın, size hemen iletelim.</p>
         </div>
         <div class="cta-actions">
-          <a href="%s" class="btn btn-primary"><span data-i18n="catp.cta.btn1">Teknik Döküman İste</span>%s</a>
+          <a href="%s" class="btn btn-primary"><span data-i18n="catp.cta.btn1">Teknik Doküman İste</span>%s</a>
           <a href="%s" class="btn btn-outline-light"><span data-i18n="catp.cta.btn2">Tüm Ürünler</span>%s</a>
         </div>
       </div>
@@ -681,7 +680,7 @@ def build_category(slug, cat_key, cat_icon, tr_title, en_title, tr_intro, en_int
     pi_tr = {cat_key: tr_title, cat_key+".lead": tr_intro,
               "catp.cta.title": "Teknik bilgi formu (TDS) mi lazım?",
               "catp.cta.desc": "Bu kategorideki ürünlerin güncel teknik veri formları için bize ulaşın, size hemen iletelim.",
-              "catp.cta.btn1": "Teknik Döküman İste", "catp.cta.btn2": "Tüm Ürünler"}
+              "catp.cta.btn1": "Teknik Doküman İste", "catp.cta.btn2": "Tüm Ürünler"}
     pi_en = {cat_key: en_title, cat_key+".lead": en_intro,
               "catp.cta.title": "Need a technical data sheet (TDS)?",
               "catp.cta.desc": "Contact us for the latest technical data sheets of the products in this category — we'll send them right away.",
@@ -1220,7 +1219,7 @@ def build_iletisim():
                 <label data-i18n="ct.form.subject">Konu</label>
                 <select data-wa-field="Konu">
                   <option data-i18n="ct.form.opt1">Ürün / Fiyat Bilgisi</option>
-                  <option data-i18n="ct.form.opt2">Teknik Döküman Talebi</option>
+                  <option data-i18n="ct.form.opt2">Teknik Doküman Talebi</option>
                   <option data-i18n="ct.form.opt3">Bayilik Başvurusu</option>
                   <option data-i18n="ct.form.opt4">Diğer</option>
                 </select>
@@ -1249,7 +1248,7 @@ def build_iletisim():
         "ct.wa.btn": "WhatsApp'tan Yazın",
         "ct.form.eyebrow": "Formu Doldurun", "ct.form.title": "Size Nasıl Yardımcı Olabiliriz?",
         "ct.form.name": "Ad Soyad", "ct.form.phone": "Telefon", "ct.form.email": "E-posta", "ct.form.subject": "Konu",
-        "ct.form.opt1": "Ürün / Fiyat Bilgisi", "ct.form.opt2": "Teknik Döküman Talebi",
+        "ct.form.opt1": "Ürün / Fiyat Bilgisi", "ct.form.opt2": "Teknik Doküman Talebi",
         "ct.form.opt3": "Bayilik Başvurusu", "ct.form.opt4": "Diğer",
         "ct.form.msg": "Mesajınız", "ct.form.msg.ph": "Talebinizi kısaca açıklayın",
         "ct.form.submit": "WhatsApp ile Gönder",
@@ -1295,7 +1294,7 @@ DOC_GROUPS = [
 
 def build_dokumanlar():
     depth = ""
-    bc = BREADCRUMB(depth, [(None, None, "Teknik Dökümanlar")])
+    bc = BREADCRUMB(depth, [(None, None, "Teknik Dokümanlar")])
 
     groups_html = []
     pi_tr = {}
@@ -1318,14 +1317,14 @@ def build_dokumanlar():
     body = """  <section class="page-hero">
     <div class="container">
       %s
-      <h1 data-i18n="dc.h1">Teknik Dökümanlar</h1>
+      <h1 data-i18n="dc.h1">Teknik Dokümanlar</h1>
       <p data-i18n="dc.lead">Ürünlerimizin teknik veri formu (TDS) ve güvenlik bilgi formunu (SDS) güncel haliyle iletebilmek için talebinizi WhatsApp veya e-posta ile alıyoruz.</p>
     </div>
   </section>
   <section class="section">
     <div class="container">
       <div class="chip-row">
-        <span class="chip active" data-i18n="dc.chip.all">Tüm Dökümanlar</span>
+        <span class="chip active" data-i18n="dc.chip.all">Tüm Dokümanlar</span>
       </div>
 %s
     </div>
@@ -1334,8 +1333,8 @@ def build_dokumanlar():
     <div class="container">
       <div class="cta-band">
         <div>
-          <h2 data-i18n="dc.cta.title">İhtiyacınız olan dökümanı bulamadınız mı?</h2>
-          <p data-i18n="dc.cta.desc">Tüm ürün gamı için TDS/SDS dökümanlarını sizin için derleyip gönderelim.</p>
+          <h2 data-i18n="dc.cta.title">İhtiyacınız olan dokümanı bulamadınız mı?</h2>
+          <p data-i18n="dc.cta.desc">Tüm ürün gamı için TDS/SDS dokümanlarını sizin için derleyip gönderelim.</p>
         </div>
         <div class="cta-actions">
           <a href="%s" target="_blank" rel="noopener" class="btn btn-primary">%s<span data-i18n="dc.cta.btn1">WhatsApp'tan İste</span></a>
@@ -1344,16 +1343,16 @@ def build_dokumanlar():
       </div>
     </div>
   </section>""" % (bc, "\n".join(groups_html),
-                    wa_link("Merhaba, ihtiyacım olan ürün için teknik döküman (TDS/SDS) talep etmek istiyorum."),
+                    wa_link("Merhaba, ihtiyacım olan ürün için teknik doküman (TDS/SDS) talep etmek istiyorum."),
                     icon("whatsapp"), icon("mail"))
 
     pi_tr.update({
-        "dc.h1": "Teknik Dökümanlar",
+        "dc.h1": "Teknik Dokümanlar",
         "dc.lead": "Ürünlerimizin teknik veri formu (TDS) ve güvenlik bilgi formunu (SDS) güncel haliyle iletebilmek için talebinizi WhatsApp veya e-posta ile alıyoruz.",
-        "dc.chip.all": "Tüm Dökümanlar",
+        "dc.chip.all": "Tüm Dokümanlar",
         "doc.sub": "Teknik Veri Formu (TDS) & Güvenlik Bilgi Formu (SDS)", "doc.req": "İste",
-        "dc.cta.title": "İhtiyacınız olan dökümanı bulamadınız mı?",
-        "dc.cta.desc": "Tüm ürün gamı için TDS/SDS dökümanlarını sizin için derleyip gönderelim.",
+        "dc.cta.title": "İhtiyacınız olan dokümanı bulamadınız mı?",
+        "dc.cta.desc": "Tüm ürün gamı için TDS/SDS dokümanlarını sizin için derleyip gönderelim.",
         "dc.cta.btn1": "WhatsApp'tan İste", "dc.cta.btn2": "E-posta Gönder",
     })
     pi_en.update({
@@ -1366,7 +1365,7 @@ def build_dokumanlar():
         "dc.cta.btn1": "Request on WhatsApp", "dc.cta.btn2": "Send an Email",
     })
     i18n_js = "{\n  tr: %s,\n  en: %s\n}" % (j(pi_tr), j(pi_en))
-    html = PAGE(depth, "Teknik Dökümanlar | MF Nautic Turkey",
+    html = PAGE(depth, "Teknik Dokümanlar | MF Nautic Turkey",
                 "Tikal Marine Systems ürünleri için teknik veri formu (TDS) ve güvenlik bilgi formu (SDS) talebi.",
                 body, i18n_js)
     write("dokumanlar.html", html)
@@ -1424,7 +1423,7 @@ def build_gizlilik():
             "İletişim formu veya WhatsApp üzerinden bizimle iletişime geçtiğinizde ad-soyad, telefon numarası, e-posta adresi, şirket bilgisi ve mesaj içeriğiniz gibi verileri işleyebiliriz.",
             "Site kullanımı sırasında tarayıcınızın teknik bilgileri (dil tercihi gibi) yalnızca tarayıcınızın yerel belleğinde (localStorage) tutulur ve tarafımıza otomatik olarak iletilmez."]),
         ("3. Verilerin Kullanım Amacı", [
-            "Talebinizi yanıtlamak, teklif hazırlamak, teknik döküman iletmek ve sizinle iletişimi sürdürmek amacıyla paylaştığınız verileri kullanırız."]),
+            "Talebinizi yanıtlamak, teklif hazırlamak, teknik doküman iletmek ve sizinle iletişimi sürdürmek amacıyla paylaştığınız verileri kullanırız."]),
         ("4. Verilerin Paylaşımı", [
             "Kişisel verileriniz, yasal zorunluluklar dışında üçüncü taraflarla paylaşılmaz. İletişim formu WhatsApp üzerinden gönderildiğinde, mesaj içeriği WhatsApp/Meta altyapısı üzerinden iletilir."]),
         ("5. Haklarınız", [

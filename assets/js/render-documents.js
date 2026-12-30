@@ -1,7 +1,7 @@
 /* =========================================================
    MF NAUTIC TURKEY — render-documents.js
    dokumanlar.html sayfasında her ÜRÜNÜ akordeon (aç/kapa) başlığı
-   olarak listeler; başlık açıldığında sadece o ürüne ait dökümanlar
+   olarak listeler; başlık açıldığında sadece o ürüne ait dokümanlar
    (tüm dil linkleriyle, indirilebilir) görünür. Kataloglar (genel
    ürün kataloğu, uygulama kılavuzu vb.) bu sayfada DEĞİL, ayrı
    kataloglar.html sayfasında listelenir.
@@ -73,7 +73,7 @@
     var lang = MF.getLang();
     var title = lang === "en" ? product.title_en : product.title_tr;
     var panelId = "doc-panel-" + (uid++);
-    var countLabel = docs.length + " " + (lang === "en" ? (docs.length === 1 ? "document" : "documents") : "döküman");
+    var countLabel = docs.length + " " + (lang === "en" ? (docs.length === 1 ? "document" : "documents") : "doküman");
     return (
       '<div class="doc-product">' +
       '<button type="button" class="doc-product-head" aria-expanded="false" aria-controls="' + panelId + '">' +
@@ -119,7 +119,7 @@
       .filter(function (item) { return item.docs.length > 0; });
 
     if (!withDocs.length) {
-      container.innerHTML = '<p class="form-note">' + (lang === "en" ? "No documents yet." : "Henüz döküman eklenmedi.") + "</p>";
+      container.innerHTML = '<p class="form-note">' + (lang === "en" ? "No documents yet." : "Henüz doküman eklenmedi.") + "</p>";
       return;
     }
 
@@ -150,7 +150,7 @@
     var container = document.getElementById("doc-list");
     if (!container) return;
     var lang = MF.getLang();
-    container.innerHTML = '<div class="form-note">' + (lang === "en" ? "Loading documents..." : "Dökümanlar yükleniyor...") + "</div>";
+    container.innerHTML = '<div class="form-note">' + (lang === "en" ? "Loading documents..." : "Dokümanlar yükleniyor...") + "</div>";
 
     var results = await Promise.all([MF.getAllProducts(), MF.getDocuments()]);
     var products = results[0] || [];

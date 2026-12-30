@@ -1,6 +1,6 @@
 /* =========================================================
    MF NAUTIC TURKEY — admin.js
-   Yönetim paneli: giriş, ürün/döküman/kategori CRUD.
+   Yönetim paneli: giriş, ürün/doküman/kategori CRUD.
    ========================================================= */
 (function () {
   var categoriesCache = [];
@@ -425,7 +425,7 @@
     var tbody = document.getElementById("documents-tbody");
     tbody.innerHTML = '<tr><td colspan="5">Yükleniyor...</td></tr>';
     var rows = await MF.adminListDocuments();
-    if (!rows.length) { tbody.innerHTML = '<tr><td colspan="5">Henüz döküman yok.</td></tr>'; return; }
+    if (!rows.length) { tbody.innerHTML = '<tr><td colspan="5">Henüz doküman yok.</td></tr>'; return; }
     tbody.innerHTML = rows.map(function (d) {
       var catTitle = d.categories ? esc(d.categories.title_tr) : "—";
       return (
@@ -444,10 +444,10 @@
     });
     tbody.querySelectorAll(".delete-document").forEach(function (b) {
       b.addEventListener("click", async function () {
-        if (!confirm("Bu dökümanı silmek istediğinizden emin misiniz?")) return;
+        if (!confirm("Bu dokümanı silmek istediğinizden emin misiniz?")) return;
         var res = await MF.adminDeleteDocument(b.getAttribute("data-id"));
         if (res.error) { flash("Silme başarısız: " + res.error.message, false); return; }
-        flash("Döküman silindi.", true);
+        flash("Doküman silindi.", true);
         loadDocuments();
       });
     });
@@ -455,7 +455,7 @@
 
   function openDocumentModal(doc) {
     document.getElementById("document-modal-error").style.display = "none";
-    document.getElementById("document-modal-title").textContent = doc ? "Döküman Düzenle" : "Yeni Döküman";
+    document.getElementById("document-modal-title").textContent = doc ? "Doküman Düzenle" : "Yeni Doküman";
     document.getElementById("df-id").value = doc ? doc.id : "";
     document.getElementById("df-category").value = doc ? (doc.category_id || "") : (categoriesCache[0] ? categoriesCache[0].id : "");
     document.getElementById("df-title-tr").value = doc ? doc.title_tr : "";
@@ -488,7 +488,7 @@
     var res = await MF.adminUpsertDocument(row);
     if (res.error) { errEl.textContent = "Kaydetme başarısız: " + res.error.message; errEl.style.display = ""; return; }
     document.getElementById("document-modal").style.display = "none";
-    flash("Döküman kaydedildi.", true);
+    flash("Doküman kaydedildi.", true);
     loadDocuments();
   });
 

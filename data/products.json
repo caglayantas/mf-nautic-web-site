@@ -1,0 +1,3380 @@
+{
+ "products": [
+  {
+   "id": "fcc19c02-ff42-469e-842f-b8f02d004002",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "slug": "tikalflex-contact-12",
+   "title_tr": "Tikalflex Contact 12",
+   "title_en": "Tikalflex Contact 12",
+   "summary_tr": "Küçülme yapmayan, çok güçlü, suya dayanıklı MS Polimer yapıştırıcı. Ahşap, alüminyum, çelik ve GRP yüzeylerde profesyonel yapıştırma için idealdir.",
+   "summary_en": "A shrink-free, very strong, waterproof MS Polymer adhesive — ideal for professional bonding on wood, aluminium, steel and GRP.",
+   "body_tr": "Tikalflex Contact 12, ahşap, alüminyum, çelik ve GRP (fiberglas) yüzeylerde kalıcı ve esnek bağlantılar oluşturan tek bileşenli bir MS Polimer yapıştırıcıdır. Nemle temas ettiğinde sertleşir ve kürleştikten sonra zımparalanabilir.",
+   "body_en": "Tikalflex Contact 12 is a one-component MS Polymer adhesive that creates permanent, flexible bonds on wood, aluminium, steel and GRP surfaces. It cures on contact with humidity and is sandable once cured.",
+   "specs": [
+    {
+     "k_en": "Chemical Base",
+     "k_tr": "Kimyasal Yapı",
+     "v_en": "MS Polymer",
+     "v_tr": "MS Polimer"
+    },
+    {
+     "k_en": "Application Temperature",
+     "k_tr": "Uygulama Sıcaklığı",
+     "v_en": "0°C to +40°C",
+     "v_tr": "0°C ile +40°C arası"
+    },
+    {
+     "k_en": "Skin Forming Time",
+     "k_tr": "Yüzey Kuruma Süresi",
+     "v_en": "10–15 minutes",
+     "v_tr": "10–15 dakika"
+    },
+    {
+     "k_en": "Curing Speed",
+     "k_tr": "Kürleşme Hızı",
+     "v_en": "~2 mm / 24h (25°C, 65% RH)",
+     "v_tr": "~2 mm / 24 saat (25°C, %65 bağıl nem)"
+    },
+    {
+     "k_en": "Shore A Hardness",
+     "k_tr": "Shore A Sertliği",
+     "v_en": "60",
+     "v_tr": "60"
+    },
+    {
+     "k_en": "Tensile Strength",
+     "k_tr": "Çekme Mukavemeti",
+     "v_en": "2.3 N/mm²",
+     "v_tr": "2,3 N/mm²"
+    },
+    {
+     "k_en": "Elongation at Break",
+     "k_tr": "Kopmada Uzama",
+     "v_en": "350%",
+     "v_tr": "%350"
+    },
+    {
+     "k_en": "Shelf Life",
+     "k_tr": "Raf Ömrü",
+     "v_en": "18 months (stored at 5°C–25°C)",
+     "v_tr": "18 ay (5°C–25°C arasında saklama)"
+    },
+    {
+     "k_en": "Saltwater / Weathering Resistance",
+     "k_tr": "Tuzlu Su / Hava Şartlarına Dayanım",
+     "v_en": "Yes",
+     "v_tr": "Evet"
+    },
+    {
+     "k_en": "UV Resistance",
+     "k_tr": "UV Dayanımı",
+     "v_en": "No — must be overcoated with paint/varnish",
+     "v_tr": "Hayır — üzeri boya/vernik ile kaplanmalı"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "24 × 70 ml cartridges",
+     "tr": "24 × 70 ml kartuş"
+    },
+    {
+     "en": "12 × 290 ml cartridges",
+     "tr": "12 × 290 ml kartuş"
+    },
+    {
+     "en": "12 × 600 ml pouches/cartridges",
+     "tr": "12 × 600 ml torba/kartuş"
+    },
+    {
+     "en": "Colours: White, Black, Grey",
+     "tr": "Renkler: Beyaz, Siyah, Gri"
+    }
+   ],
+   "features": [
+    {
+     "en": "High bonding strength, compensates for tolerances",
+     "tr": "Yüksek yapışma mukavemeti, toleransları telafi eder"
+    },
+    {
+     "en": "Shrink-free, suitable for above- and below-water applications",
+     "tr": "Küçülme yapmaz, su altı ve su üstü uygulamalara uygundur"
+    },
+    {
+     "en": "Sandable when cured, compatible with normal paint/varnish",
+     "tr": "Kürleştikten sonra zımparalanabilir, normal boya/vernik ile uyumludur"
+    },
+    {
+     "en": "Resistant to nitric acid, caustic soda, oil and diesel",
+     "tr": "Nitrik asit, kostik soda, yağ ve dizele karşı dayanıklıdır"
+    }
+   ],
+   "video_url": "https://www.youtube.com/watch?v=9kLhh4HAotc",
+   "image_url": "/assets/images/products/tikalflex-contact-12.jpg",
+   "tag_tr": "Öne Çıkan Ürün",
+   "tag_en": "Featured Product",
+   "icon": "droplet",
+   "featured": true,
+   "published": true,
+   "sort_order": 0,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "yapistirici-ve-mastikler",
+    "title_en": "Adhesives & Sealants",
+    "title_tr": "Yapıştırıcı ve Mastikler"
+   }
+  },
+  {
+   "id": "d61eff63-1391-4b22-a566-8f769034260a",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "slug": "tikalflex-clear-10",
+   "title_tr": "Tikalflex Clear 10",
+   "title_en": "Tikalflex Clear 10",
+   "summary_tr": "İç mekan uygulamaları için şeffaf MS Polimer yapıştırıcı; hava koşullarına dayanıklıdır ancak doğrudan UV ışığına maruz bırakılmamalıdır.",
+   "summary_en": "Transparent MS polymer adhesive for interior applications, weatherproof but not for direct UV exposure.",
+   "body_tr": "TIKALFLEX Clear 10, tüm iç mekan uygulamaları için şeffaf bir MS Polimer yapıştırıcıdır. Çelik, alüminyum, ahşap veya GRP ile birçok deniz dışı yüzey uygulamasının yapıştırılması ve derzlenmesi için uygundur. TIKALFLEX Clear 10 hava koşullarına dayanıklıdır ancak doğrudan UV ışığında kullanılmamalıdır. Sabunlu su ve spatula ile düzgün derzler oluşturacak şekilde uygulanabilir ve geleneksel vernik sistemleriyle boyanabilir.",
+   "body_en": "TIKALFLEX Clear 10 is a transparent MS polymer adhesive for all interior applications. It is suitable for bonding and sealing many maritime exterior applications with steel, aluminium, wood or GRP. TIKALFLEX Clear 10 is weatherproof but shall not be used in direct UV light. It can be applied with soapy water and a putty knife to form smooth sealing joints and can be overpainted with conventional varnish systems.",
+   "specs": [
+    {
+     "k_en": "Chemical Basis",
+     "k_tr": "Kimyasal Yapı",
+     "v_en": "MS polymer",
+     "v_tr": "MS Polimer"
+    },
+    {
+     "k_en": "Processing Temperature",
+     "k_tr": "Uygulama Sıcaklığı",
+     "v_en": "0° to 40°",
+     "v_tr": "0°C ile 40°C arası"
+    },
+    {
+     "k_en": "Density",
+     "k_tr": "Yoğunluk",
+     "v_en": "1.01 g/ml",
+     "v_tr": "1.01 g/ml"
+    },
+    {
+     "k_en": "Skin Forming Time",
+     "k_tr": "Yüzey Kuruma Süresi",
+     "v_en": "15 min",
+     "v_tr": "15 dakika"
+    },
+    {
+     "k_en": "Through-hardening after 24h",
+     "k_tr": "24 Saatte Kürleşme",
+     "v_en": "< 2 mm",
+     "v_tr": "< 2 mm"
+    },
+    {
+     "k_en": "Shelf-life (5°C to 25°C)",
+     "k_tr": "Raf Ömrü (5°C–25°C)",
+     "v_en": "18 months",
+     "v_tr": "18 ay"
+    },
+    {
+     "k_en": "Temperature Stability After Curing",
+     "k_tr": "Kürleşme Sonrası Sıcaklık Dayanımı",
+     "v_en": "-40°C to +90°C",
+     "v_tr": "-40°C ile +90°C arası"
+    },
+    {
+     "k_en": "Shore A Hardness",
+     "k_tr": "Shore A Sertliği",
+     "v_en": "38",
+     "v_tr": "38"
+    },
+    {
+     "k_en": "Tensile Strength",
+     "k_tr": "Çekme Mukavemeti",
+     "v_en": "2.2 N/mm²",
+     "v_tr": "2.2 N/mm²"
+    },
+    {
+     "k_en": "Elongation at Failure",
+     "k_tr": "Kopmada Uzama",
+     "v_en": "250%",
+     "v_tr": "%250"
+    },
+    {
+     "k_en": "UV Resistant",
+     "k_tr": "UV Dayanımı",
+     "v_en": "No",
+     "v_tr": "Hayır"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "290 ml cartridge, 1 box with 12 pcs",
+     "tr": "290 ml kartuş, 12'li kutu"
+    },
+    {
+     "en": "Colour: Transparent",
+     "tr": "Renk: Şeffaf"
+    }
+   ],
+   "features": [
+    {
+     "en": "Weatherproof",
+     "tr": "Hava koşullarına dayanıklı"
+    },
+    {
+     "en": "Not UV resistant, must be overpainted",
+     "tr": "UV dayanımlı değildir, üzeri boyanmalıdır"
+    },
+    {
+     "en": "Compensates for tolerances, shrink-free",
+     "tr": "Toleransları telafi eder, küçülme yapmaz"
+    },
+    {
+     "en": "Sandable when cured",
+     "tr": "Kürleştikten sonra zımparalanabilir"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/tikalflex-clear-10.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "droplet",
+   "featured": false,
+   "published": true,
+   "sort_order": 1,
+   "created_at": "2026-08-31T18:55:25.731221+00:00",
+   "updated_at": "2026-08-31T18:55:25.731221+00:00",
+   "categories": {
+    "slug": "yapistirici-ve-mastikler",
+    "title_en": "Adhesives & Sealants",
+    "title_tr": "Yapıştırıcı ve Mastikler"
+   }
+  },
+  {
+   "id": "83fc112c-b96f-4bcd-b272-9f00732cf5d2",
+   "category_id": "0d8c1dfa-d9aa-4b9a-92cd-51a2fb27be51",
+   "slug": "hp-mg",
+   "title_tr": "HP-MG Deniz Gresi",
+   "title_en": "HP-MG Marine Grease",
+   "summary_tr": "Deniz ortamı için geliştirilmiş, korozyona ve suya karşı yüksek dayanım gösteren özel performans gresi.",
+   "summary_en": "A special high-performance grease developed for the marine environment, with strong resistance to corrosion and water.",
+   "body_tr": "Tikal HP-MG, kalsiyum sabunu ve aşırı yüksek basınç (EP) katkı maddeleri içeren mineral yağ bazlı bir yağlayıcıdır. Deniz suyuyla doğrudan temas eden parçalar için uzun ömürlü korozyon koruması sağlar: EP katkı maddeleri metal yüzeyde hidrofobik bir reaksiyon tabakası oluşturarak korozyonu önler ve suyu iter; aynı zamanda sürtünmeyi ve aşınmayı azaltır, yüksek basınç altında birbirine sürtünen metal yüzeylerin kaynamasını (yapışmasını) önler.",
+   "body_en": "Tikal HP-MG is a mineral oil based lubricant with calcium soap and extreme high pressure (EP) additives. It provides long-lasting corrosion protection for components in direct contact with seawater: the EP additives form a hydrophobic reaction layer on the metal surface that prevents corrosion and repels water, while reducing friction and wear and protecting against the welding of two rubbing metal surfaces under high pressure.",
+   "specs": [
+    {
+     "k_en": "Thickener",
+     "k_tr": "Kıvamlaştırıcı",
+     "v_en": "Calcium soap",
+     "v_tr": "Kalsiyum sabunu"
+    },
+    {
+     "k_en": "Base Oil",
+     "k_tr": "Baz Yağ",
+     "v_en": "Mineral oil",
+     "v_tr": "Mineral yağ"
+    },
+    {
+     "k_en": "Colour / Appearance",
+     "k_tr": "Renk / Görünüm",
+     "v_en": "Light brown",
+     "v_tr": "Açık kahverengi"
+    },
+    {
+     "k_en": "Type of Protective Film",
+     "k_tr": "Koruyucu Film Tipi",
+     "v_en": "Pasty",
+     "v_tr": "Macunsu"
+    },
+    {
+     "k_en": "Kin. Viscosity, Base Oil 40°C",
+     "k_tr": "Kin. Viskozite (40°C)",
+     "v_en": "Approx. 95",
+     "v_tr": "Yaklaşık 95"
+    },
+    {
+     "k_en": "Kin. Viscosity, Base Oil 100°C",
+     "k_tr": "Kin. Viskozite (100°C)",
+     "v_en": "Approx. 8",
+     "v_tr": "Yaklaşık 8"
+    },
+    {
+     "k_en": "Walk Penetration [1/10 mm]",
+     "k_tr": "Penetrasyon [1/10 mm]",
+     "v_en": "285–310",
+     "v_tr": "285–310"
+    },
+    {
+     "k_en": "Dropping Point",
+     "k_tr": "Damlama Noktası",
+     "v_en": "> 100 °C",
+     "v_tr": "> 100 °C"
+    },
+    {
+     "k_en": "Operating Temperature",
+     "k_tr": "Çalışma Sıcaklığı",
+     "v_en": "-25 °C to 80 °C",
+     "v_tr": "-25 °C ile 80 °C arası"
+    },
+    {
+     "k_en": "Corrosion Test (EMCOR), 3% NaCl Solution",
+     "k_tr": "Korozyon Testi (EMCOR, %3 NaCl)",
+     "v_en": "0 and 1",
+     "v_tr": "0 ve 1"
+    },
+    {
+     "k_en": "VKA Welding Force",
+     "k_tr": "VKA Kaynak Kuvveti",
+     "v_en": "> 3000 N",
+     "v_tr": "> 3000 N"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "400 g cartridge (grease gun)",
+     "tr": "400 g kartuş (gres tabancası)"
+    },
+    {
+     "en": "400 ml spray can",
+     "tr": "400 ml sprey kutusu"
+    },
+    {
+     "en": "Colour: light brown",
+     "tr": "Renk: açık kahverengi"
+    }
+   ],
+   "features": [
+    {
+     "en": "Very good resistance to salt water",
+     "tr": "Tuzlu suya karşı çok iyi direnç"
+    },
+    {
+     "en": "Excellent corrosion protection",
+     "tr": "Mükemmel korozyon koruması"
+    },
+    {
+     "en": "Extreme pressure resistance",
+     "tr": "Aşırı basınca dayanıklılık"
+    },
+    {
+     "en": "Prevents welding (seizing) of workpieces",
+     "tr": "Parçaların birbirine kaynamasını (yapışmasını) önler"
+    },
+    {
+     "en": "Wear protection through EP additives",
+     "tr": "EP (Aşırı Basınç) katkı maddeleriyle aşınma koruması"
+    },
+    {
+     "en": "Corrosion protection for outdoor storage up to 1 year",
+     "tr": "Açık havada depolamada 1 yıla kadar korozyon koruması"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/hp-mg.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "droplet",
+   "featured": false,
+   "published": true,
+   "sort_order": 2,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "deniz-yaglayicilari",
+    "title_en": "Marine Lubricants",
+    "title_tr": "Deniz Yağlayıcıları"
+   }
+  },
+  {
+   "id": "ecf518ba-86be-4d73-935f-01a1abc4916a",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "slug": "tikalflex-pcw-14",
+   "title_tr": "Tikalflex PCW 14",
+   "title_en": "Tikalflex PCW 14",
+   "summary_tr": "Polikarbonat, akrilik veya cam pencere ve vitrifikasyon uygulamaları için son derece UV dayanımlı, deniz sınıfı silikon dolgu macunu.",
+   "summary_en": "Extremely UV-resistant marine-grade silicone sealant for windows and glazing in polycarbonate, acrylic or glass.",
+   "body_tr": "PCW14, polikarbonat, akrilik veya camdan yapılmış her türlü pencere ve vitrifikasyon için yüksek kaliteli bir dolgu macunudur. Ön gerilmeli akrilik camda (Pleksiglas) ve polikarbonatta (Makrolon, Lexan) gerilme çatlaklarına neden olmaz. Ahşap, metal ve GRP üzerine astarsız uygulanır. PCW14, son derece UV dayanımlı, çok dayanıklı, deniz sınıfı bir silikondur; düşük kokuludur ve rengini uzun süre korur.",
+   "body_en": "PCW14 is a high-quality sealant for all types of windows and glazing made of polycarbonate, acrylic or glass. It does not cause stress cracking on pre-stressed acrylic glass (Plexiglas) or polycarbonate (Makrolon, Lexan). It is applied without primer on wood, metal and GRP. PCW14 is an extremely UV-resistant, highly durable marine-grade silicone that is low-odor and highly color-fast.",
+   "specs": [
+    {
+     "k_en": "Base",
+     "k_tr": "Kimyasal Yapı",
+     "v_en": "Polysiloxane silicone",
+     "v_tr": "Polisiloksan silikon"
+    },
+    {
+     "k_en": "Curing System",
+     "k_tr": "Kürleşme Sistemi",
+     "v_en": "Moisture curing",
+     "v_tr": "Nem ile kürleşme"
+    },
+    {
+     "k_en": "Skin Forming Time",
+     "k_tr": "Yüzey Kuruma Süresi",
+     "v_en": "10-20 minutes",
+     "v_tr": "10–20 dakika"
+    },
+    {
+     "k_en": "Curing Time",
+     "k_tr": "Kürleşme Süresi",
+     "v_en": "approx. 2mm / 24h",
+     "v_tr": "yaklaşık 2mm / 24 saat"
+    },
+    {
+     "k_en": "Hardness (Shore A)",
+     "k_tr": "Sertlik (Shore A)",
+     "v_en": "20-25",
+     "v_tr": "20–25"
+    },
+    {
+     "k_en": "Density",
+     "k_tr": "Yoğunluk",
+     "v_en": "1.03 g/ml",
+     "v_tr": "1.03 g/ml"
+    },
+    {
+     "k_en": "Elongation at Break",
+     "k_tr": "Kopmada Uzama",
+     "v_en": "> 600%",
+     "v_tr": "> %600"
+    },
+    {
+     "k_en": "Elastic Recovery",
+     "k_tr": "Elastik Geri Dönüş",
+     "v_en": "> 80%",
+     "v_tr": "> %80"
+    },
+    {
+     "k_en": "Tensile Strength",
+     "k_tr": "Çekme Mukavemeti",
+     "v_en": "1.50 N/mm²",
+     "v_tr": "1.50 N/mm²"
+    },
+    {
+     "k_en": "Processing Temperature",
+     "k_tr": "Uygulama Sıcaklığı",
+     "v_en": "5°C - 35°C",
+     "v_tr": "5°C – 35°C"
+    },
+    {
+     "k_en": "Temperature Resistance",
+     "k_tr": "Sıcaklık Dayanımı",
+     "v_en": "-40°C - 180°C",
+     "v_tr": "-40°C – 180°C"
+    },
+    {
+     "k_en": "UV Resistant",
+     "k_tr": "UV Dayanımı",
+     "v_en": "Yes",
+     "v_tr": "Evet"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "12 × 300 ml cartridges",
+     "tr": "12 × 300 ml kartuş"
+    },
+    {
+     "en": "Colour: Black",
+     "tr": "Renk: Siyah"
+    }
+   ],
+   "features": [
+    {
+     "en": "Extremely UV-resistant",
+     "tr": "Son derece UV dayanımlı"
+    },
+    {
+     "en": "Very good adhesion on PVC, acrylic, polycarbonate and glass",
+     "tr": "PVC, akrilik, polikarbonat ve cam üzerinde çok iyi yapışma"
+    },
+    {
+     "en": "Very good adhesion on wood, metal and GRP",
+     "tr": "Ahşap, metal ve GRP üzerinde çok iyi yapışma"
+    },
+    {
+     "en": "No primer required",
+     "tr": "Astar gerektirmez"
+    },
+    {
+     "en": "Cannot be overpainted",
+     "tr": "Üzeri boyanamaz"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/tikalflex-pcw-14.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "droplet",
+   "featured": false,
+   "published": true,
+   "sort_order": 2,
+   "created_at": "2026-08-31T18:55:25.731221+00:00",
+   "updated_at": "2026-08-31T18:55:25.731221+00:00",
+   "categories": {
+    "slug": "yapistirici-ve-mastikler",
+    "title_en": "Adhesives & Sealants",
+    "title_tr": "Yapıştırıcı ve Mastikler"
+   }
+  },
+  {
+   "id": "fa114c38-43c6-4828-8ff6-02a2368997c3",
+   "category_id": "39d40140-c2bc-4395-aca9-41a7378e738d",
+   "slug": "fast-patch",
+   "title_tr": "Fast Patch",
+   "title_en": "Fast Patch",
+   "summary_tr": "Hızlı kuruyan, kolay zımparalanabilen, tekne gövde ve güverte onarımları için profesyonel dolgu macunu.",
+   "summary_en": "A fast-curing, easy-to-sand professional filler putty for hull and deck repairs.",
+   "body_tr": "TIKAL Fast Patch; GRP (fiberglas), ahşap, çelik veya alüminyum gibi tüm tekne yapım malzemelerinde, su üstü ve su altı uygulamalarında kullanılabilen, iki bileşenli, hızlı kürleşen bir epoksi dolgu macunudur. Kolayca karıştırılır ve düşük su emme oranı sayesinde ozmoz hasarlarının onarımında da kullanılabilir. Açık rengi sayesinde beyaz veya açık renkli boyaların altında iz bırakmadan kullanılabilir.",
+   "body_en": "TIKAL Fast Patch is a two-component, fast-curing epoxy filler for all boatbuilding materials such as GRP, wood, steel or aluminium, for use above and below the waterline. It mixes easily and its low water absorption makes it also suitable for repairing osmosis damage. Thanks to its light colour, Fast Patch can be used behind white or light-coloured paint without showing through.",
+   "specs": [
+    {
+     "k_en": "Storage Shelf Life",
+     "k_tr": "Raf Ömrü",
+     "v_en": "24 months",
+     "v_tr": "24 ay"
+    },
+    {
+     "k_en": "Density",
+     "k_tr": "Yoğunluk",
+     "v_en": "1.6 g/cm³",
+     "v_tr": "1,6 g/cm³"
+    },
+    {
+     "k_en": "Working Temperature",
+     "k_tr": "Çalışma Sıcaklığı",
+     "v_en": "+5 °C to +35 °C",
+     "v_tr": "+5 °C ile +35 °C arası"
+    },
+    {
+     "k_en": "Pot Life",
+     "k_tr": "Kullanım Süresi (Pot Life)",
+     "v_en": "20 min",
+     "v_tr": "20 dakika"
+    },
+    {
+     "k_en": "Curing Time",
+     "k_tr": "Kürleşme Süresi",
+     "v_en": "3–6 h",
+     "v_tr": "3–6 saat"
+    },
+    {
+     "k_en": "Sandable After",
+     "k_tr": "Zımparalanabilirlik",
+     "v_en": "min. 6 h",
+     "v_tr": "min. 6 saat"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "600 g twin tins",
+     "tr": "600 g ikili kutu"
+    },
+    {
+     "en": "4.5 kg twin tins",
+     "tr": "4,5 kg ikili kutu"
+    },
+    {
+     "en": "Colour: very light grey",
+     "tr": "Renk: çok açık gri"
+    }
+   ],
+   "features": [
+    {
+     "en": "Fast curing",
+     "tr": "Hızlı kürleşir"
+    },
+    {
+     "en": "High strength",
+     "tr": "Yüksek mukavemet"
+    },
+    {
+     "en": "Easily sandable",
+     "tr": "Kolay zımparalanabilir"
+    },
+    {
+     "en": "High breaking strength",
+     "tr": "Yüksek kopma mukavemeti"
+    },
+    {
+     "en": "Simple mixing ratio",
+     "tr": "Basit karışım oranı"
+    },
+    {
+     "en": "Low water absorption",
+     "tr": "Düşük su emme oranı"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/fast-patch.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "layers",
+   "featured": false,
+   "published": true,
+   "sort_order": 3,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "dolgu-macunlari",
+    "title_en": "Fillers",
+    "title_tr": "Dolgu Macunları"
+   }
+  },
+  {
+   "id": "ac32d264-2074-4995-aab6-2af7f43d496e",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "slug": "tikalflex-tbj-30",
+   "title_tr": "Tikalflex TBJ 30",
+   "title_en": "Tikalflex TBJ 30",
+   "summary_tr": "Bağlantı ve genleşme derzleri için, teak güverte derzlerinde ideal, son derece UV dayanımlı SMP esaslı dolgu macunu.",
+   "summary_en": "Extremely UV-resistant SMP-based sealant for connection and expansion joints, ideal for teak deck seams.",
+   "body_tr": "Tikalflex Bedding Joint 30 (TBJ 30), SMP hibrit teknolojisine dayanan, son derece UV dayanımlı ve sağlam bir dolgu macunudur. Bağlantı derzleri ve genleşme derzleri ile teak, yapı veya cam arasındaki derzlemeler için uygundur. Yüksek esneklik, iyi mekanik mukavemet ve uzun açık kalma süresi sunar; çözücü, izosiyanat ve silikon içermez, emisyonları çok düşüktür.",
+   "body_en": "Tikalflex Bedding Joint 30 (TBJ 30) is an extremely UV-resistant, steadfast sealant based on SMP hybrid technology. It is suitable for connection joints and expansion joints, and for beadings between teak, structure or glass. It offers high elasticity, good mechanical strength, a long open time, and is solvent-, isocyanate- and silicone-free with very low emissions.",
+   "specs": [
+    {
+     "k_en": "Chemical Base",
+     "k_tr": "Kimyasal Yapı",
+     "v_en": "SMP Hybrid",
+     "v_tr": "SMP Hibrit"
+    },
+    {
+     "k_en": "Density",
+     "k_tr": "Yoğunluk",
+     "v_en": "1.48 ± 0.05 g/cm³",
+     "v_tr": "1.48 ± 0.05 g/cm³"
+    },
+    {
+     "k_en": "Shore A Hardness",
+     "k_tr": "Shore A Sertliği",
+     "v_en": "32",
+     "v_tr": "32"
+    },
+    {
+     "k_en": "Skin Time",
+     "k_tr": "Yüzey Kuruma Süresi",
+     "v_en": "30 min",
+     "v_tr": "30 dakika"
+    },
+    {
+     "k_en": "Shelf Life (5°C to 25°C)",
+     "k_tr": "Raf Ömrü (5°C–25°C)",
+     "v_en": "18 months",
+     "v_tr": "18 ay"
+    },
+    {
+     "k_en": "Application Temperature",
+     "k_tr": "Uygulama Sıcaklığı",
+     "v_en": "5°C to 40°C",
+     "v_tr": "5°C – 40°C"
+    },
+    {
+     "k_en": "Curing Time",
+     "k_tr": "Kürleşme Süresi",
+     "v_en": "2.5mm / 24h",
+     "v_tr": "2.5mm / 24 saat"
+    },
+    {
+     "k_en": "Temperature Resistance After Curing",
+     "k_tr": "Kürleşme Sonrası Sıcaklık Dayanımı",
+     "v_en": "-40°C to +90°C",
+     "v_tr": "-40°C – +90°C"
+    },
+    {
+     "k_en": "Sag Resistance",
+     "k_tr": "Akma Direnci",
+     "v_en": "Non-sagging",
+     "v_tr": "Akma yapmaz"
+    },
+    {
+     "k_en": "Tensile Strength",
+     "k_tr": "Çekme Mukavemeti",
+     "v_en": "1.6 N/mm²",
+     "v_tr": "1.6 N/mm²"
+    },
+    {
+     "k_en": "Elongation at Break",
+     "k_tr": "Kopmada Uzama",
+     "v_en": "approx. 600%",
+     "v_tr": "yaklaşık %600"
+    },
+    {
+     "k_en": "UV Resistant",
+     "k_tr": "UV Dayanımı",
+     "v_en": "Yes",
+     "v_tr": "Evet"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "12 × 600 ml alu-foil",
+     "tr": "12 × 600 ml alüminyum folyo ambalaj"
+    },
+    {
+     "en": "Colours: Black, Grey, White",
+     "tr": "Renkler: Siyah, Gri, Beyaz"
+    }
+   ],
+   "features": [
+    {
+     "en": "High elasticity, good mechanical strength",
+     "tr": "Yüksek esneklik, iyi mekanik mukavemet"
+    },
+    {
+     "en": "Long open time",
+     "tr": "Uzun açık kalma süresi"
+    },
+    {
+     "en": "Solvent-, isocyanate- and silicone-free",
+     "tr": "Çözücü, izosiyanat ve silikon içermez"
+    },
+    {
+     "en": "Extremely UV-resistant, very broad adhesion spectrum",
+     "tr": "Son derece UV dayanımlı, geniş yapışma yelpazesi"
+    },
+    {
+     "en": "Sandable and paintable, no primer required",
+     "tr": "Zımparalanabilir ve boyanabilir, astar gerektirmez"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/tikalflex-tbj-30.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "droplet",
+   "featured": false,
+   "published": true,
+   "sort_order": 3,
+   "created_at": "2026-08-31T18:55:25.731221+00:00",
+   "updated_at": "2026-08-31T18:55:25.731221+00:00",
+   "categories": {
+    "slug": "yapistirici-ve-mastikler",
+    "title_en": "Adhesives & Sealants",
+    "title_tr": "Yapıştırıcı ve Mastikler"
+   }
+  },
+  {
+   "id": "357b42c1-d1d3-4952-9fc3-a80d37b2bd14",
+   "category_id": "39d40140-c2bc-4395-aca9-41a7378e738d",
+   "slug": "fast-patch-light",
+   "title_tr": "Fast Patch LIGHT",
+   "title_en": "Fast Patch LIGHT",
+   "summary_tr": "Fast Patch'in daha hafif, düşük yoğunluklu versiyonu; büyük yüzey onarımlarında daha az ağırlık artışı sağlar.",
+   "summary_en": "A lighter, low-density version of Fast Patch — adds less weight on larger surface repairs.",
+   "body_tr": "FastPatch LIGHT; fiberglas, ahşap, çelik veya alüminyum gibi tüm tekne yapım malzemelerinde su üstü ve su altı uygulamaları için kullanılan, iki bileşenli, hızlı kürleşen bir epoksi dolgu macunudur. Kolayca karıştırılır ve düşük su emme oranı sayesinde ozmoz hasarlarının onarımında da kullanılabilir. Fast Patch'ten farklı olarak son derece hafiftir; bu sayede yarış tekneleri ve yüksek performanslı yatlarda ağırlık optimizasyonuna katkı sağlar.",
+   "body_en": "FastPatch LIGHT is a two-component, fast-curing epoxy filler for all boatbuilding materials such as fibreglass, wood, steel or aluminium, for above- and underwater applications. It mixes easily and its low water absorption also makes it suitable for repairing osmosis damage. Unlike Fast Patch, it is extremely lightweight, making it ideal for weight optimisation on racing boats and high-performance yachts.",
+   "specs": [],
+   "packaging": [
+    {
+     "en": "Combination pack: 480 g × 6",
+     "tr": "Kombine paket: 480 g × 6"
+    },
+    {
+     "en": "Combination pack: 1.8 kg × 3",
+     "tr": "Kombine paket: 1,8 kg × 3"
+    },
+    {
+     "en": "Colour: light grey",
+     "tr": "Renk: açık gri"
+    }
+   ],
+   "features": [
+    {
+     "en": "Fast curing",
+     "tr": "Hızlı kürleşir"
+    },
+    {
+     "en": "Excellent adhesion",
+     "tr": "Mükemmel yapışma"
+    },
+    {
+     "en": "Easy to sand",
+     "tr": "Kolay zımparalanabilir"
+    },
+    {
+     "en": "High breaking strength",
+     "tr": "Yüksek kopma mukavemeti"
+    },
+    {
+     "en": "Simple mixing ratio",
+     "tr": "Basit karışım oranı"
+    },
+    {
+     "en": "Low water absorption",
+     "tr": "Düşük su emme oranı"
+    },
+    {
+     "en": "Extremely lightweight",
+     "tr": "Son derece hafif"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/fast-patch-light.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "layers",
+   "featured": false,
+   "published": true,
+   "sort_order": 4,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "dolgu-macunlari",
+    "title_en": "Fillers",
+    "title_tr": "Dolgu Macunları"
+   }
+  },
+  {
+   "id": "855e54a9-202d-4beb-8da4-e522c4dc52a9",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "slug": "tikalflex-cleaning-cloths-c",
+   "title_tr": "Tikalflex Cleaning Cloths C",
+   "title_en": "Tikalflex Cleaning Cloths C",
+   "summary_tr": "Elden, aletlerden ve yüzeylerden henüz sertleşmemiş dolgu macunu, PUR köpük ve yapıştırıcı kalıntılarını nazikçe temizleyen, kullanıma hazır temizlik mendilleri.",
+   "summary_en": "Ready-to-use cleaning wipes that gently remove uncured sealant, PUR foam and adhesive residue from hands, tools and surfaces.",
+   "body_tr": "Cleaning Cloths C, pratik bir dispenser içinden çıkan kullanıma hazır mendillerle, henüz sertleşmemiş dolgu macunu, PUR köpük ve yapıştırıcıları nazikçe temizlemek için son derece etkili, çok amaçlı temizlik ürünleridir. Eller, aletler ve yüzeylerdeki sertleşmemiş MS Polimerleri (örn. Tikalflex), silikonları, sprey yapıştırıcıları, PUR köpük ve yapıştırıcıları (örn. Sikaflex), sertleşmemiş epoksi reçineleri, yağlayıcıları (yağ, gres, mürekkep, çim lekesi) ve boyaları (akrilik, yağlı, suya dayalı) temizler.",
+   "body_en": "Cleaning Cloths C are highly effective, universal cleaning agents for gently removing sealant, PUR foams and adhesives before they have hardened, using ready-to-use wipes from a practical dispenser. They clean hands, tools and surfaces of uncured MS polymers, silicones, spray adhesives, PUR foams and adhesives, uncured epoxy resins, lubricants (oil, grease, ink, grass stains) and paints (acrylic, oil and water based).",
+   "specs": [
+    {
+     "k_en": "Contents",
+     "k_tr": "İçerik",
+     "v_en": "Water-soluble solvents, thickener",
+     "v_tr": "Suda çözünür solventler, kıvam artırıcı"
+    },
+    {
+     "k_en": "Storage Stability",
+     "k_tr": "Saklama Sıcaklığı",
+     "v_en": "+5°C to +45°C",
+     "v_tr": "+5°C – +45°C"
+    },
+    {
+     "k_en": "Storage",
+     "k_tr": "Saklama Koşulları",
+     "v_en": "Frost-free, dry, upright, 24 months unopened",
+     "v_tr": "Donmadan, kuru, dik konumda, açılmamış halde 24 ay"
+    },
+    {
+     "k_en": "Content",
+     "k_tr": "İçerik Miktarı",
+     "v_en": "80 cloths (20×30 cm), dispensed singly",
+     "v_tr": "80 adet mendil (20×30 cm), tekli çıkışlı"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "Tin with 80 cloths (20 × 30 cm)",
+     "tr": "80 mendilli teneke kutu (20 × 30 cm)"
+    },
+    {
+     "en": "Colour: White",
+     "tr": "Renk: Beyaz"
+    }
+   ],
+   "features": [
+    {
+     "en": "Dermatologically safe",
+     "tr": "Dermatolojik olarak güvenlidir"
+    },
+    {
+     "en": "Fast, simple application",
+     "tr": "Hızlı ve kolay uygulama"
+    },
+    {
+     "en": "Practical dispenser",
+     "tr": "Pratik dispenser"
+    },
+    {
+     "en": "Cleans intensively and effectively",
+     "tr": "Yoğun ve etkili temizler"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/tikalflex-cleaning-cloths-c.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "droplet",
+   "featured": false,
+   "published": true,
+   "sort_order": 4,
+   "created_at": "2026-08-31T18:55:25.731221+00:00",
+   "updated_at": "2026-08-31T18:55:25.731221+00:00",
+   "categories": {
+    "slug": "yapistirici-ve-mastikler",
+    "title_en": "Adhesives & Sealants",
+    "title_tr": "Yapıştırıcı ve Mastikler"
+   }
+  },
+  {
+   "id": "7b53d348-7cb6-4172-8d4a-34530cbc4cf6",
+   "category_id": "5794d1b7-fb96-4406-b0f6-6545e1712859",
+   "slug": "tef-gel",
+   "title_tr": "Tikal Tef-Gel",
+   "title_en": "Tikal Tef-Gel",
+   "summary_tr": "Vida, cıvata, pervane mili gibi metal bağlantı elemanlarını elektrolitik korozyona karşı koruyan özel anti-sızdırmazlık gresi.",
+   "summary_en": "A special anti-seize gel that protects fasteners such as screws, bolts and propeller shafts against galvanic corrosion.",
+   "body_tr": "Almanya'da TIKAL MARINE SYSTEMS tarafından üretilen TIKAL Tef-Gel, evrensel kullanıma uygun, su geçirmez, PTFE bazlı bir pastadır. Metal çiçeklenmesini önler ve farklı metal türleri arasındaki galvanik akımlardan kaynaklanan korozyona karşı güvenilir koruma sağlar; ayrıca deniz suyuna dayanıklı bir yağlayıcı ve su geçişini önleyen bir sızdırmazlık malzemesi olarak da kullanılabilir. Vida ve cıvatalara Tef-Gel uygulandığında, deniz suyunda yoğun kullanımdan sonra bile kolayca sökülebilirler. TIKAL Tef-Gel sağlığa zararlı değildir ve herhangi bir tehlike işareti taşımaz.",
+   "body_en": "Manufactured in Germany by TIKAL MARINE SYSTEMS, TIKAL Tef-Gel is a watertight, PTFE-based paste for universal use. It prevents metal blooming and reliably protects against galvanic corrosion between dissimilar metal types, and can also be used as a seawater-resistant lubricant and sealant to prevent water penetration. Always apply Tef-Gel to screws and bolts so they can be removed easily even after intensive use in seawater. TIKAL Tef-Gel is not harmful to health and carries no hazard labelling.",
+   "specs": [],
+   "packaging": [
+    {
+     "en": "10 g tubes, 20 × loose in bags",
+     "tr": "10 g tüp, 20 × tekli poşette"
+    },
+    {
+     "en": "10 g tubes in counter display box (20 pcs, pack = 1)",
+     "tr": "10 g tüp, sayaç teşhir kutusunda (20 adet, koli = 1)"
+    },
+    {
+     "en": "60 g tin",
+     "tr": "60 g kutu"
+    },
+    {
+     "en": "360 g Euro cartridge",
+     "tr": "360 g Euro kartuş"
+    },
+    {
+     "en": "500 g tin",
+     "tr": "500 g kutu"
+    },
+    {
+     "en": "Colour: white",
+     "tr": "Renk: beyaz"
+    }
+   ],
+   "features": [
+    {
+     "en": "Waterproof",
+     "tr": "Su geçirmez"
+    },
+    {
+     "en": "Environmentally friendly",
+     "tr": "Çevre dostu"
+    },
+    {
+     "en": "Never dries out",
+     "tr": "Asla kurumaz"
+    },
+    {
+     "en": "Prevents galvanic corrosion between dissimilar metals",
+     "tr": "Farklı metaller arasındaki galvanik korozyonu önler"
+    },
+    {
+     "en": "No hazard labelling, not harmful to health",
+     "tr": "Tehlike işareti taşımaz, sağlığa zararlı değildir"
+    }
+   ],
+   "video_url": "https://www.youtube.com/watch?v=50jN3mmFOu4",
+   "image_url": "/assets/images/products/tikal-tef-gel.jpg",
+   "tag_tr": "Öne Çıkan Ürün",
+   "tag_en": "Featured Product",
+   "icon": "shield-check",
+   "featured": true,
+   "published": true,
+   "sort_order": 5,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "tikal-tef-gel",
+    "title_en": "Tikal Tef-Gel",
+    "title_tr": "Tikal Tef-Gel"
+   }
+  },
+  {
+   "id": "fb05aa81-b00e-4f50-9963-d4a9d38bf388",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "slug": "tsc-plus",
+   "title_tr": "TSC plus",
+   "title_en": "TSC plus",
+   "summary_tr": "Teak derzleri için tek bileşenli, esnek ve dayanıklı kalafat (derz dolgu) macunu.",
+   "summary_en": "A one-component, flexible and durable caulking compound for teak deck seams.",
+   "body_tr": "Tikalflex TSCplus, teak güverteleri derzlemek ve sızdırmazlığını sağlamak için özel olarak geliştirilmiş, tek bileşenli, macun kıvamında, nötr kürleşen bir yapıştırıcı derz dolgu malzemesidir. TSC, 25 yılı aşkın süredir üretilmektedir.",
+   "body_en": "Tikalflex TSCplus is a one-part, paste-like, neutral-cure adhesive sealant specially designed to caulk and seal teak decks. TSC has been in production for more than 25 years.",
+   "specs": [
+    {
+     "k_en": "Chemical Base",
+     "k_tr": "Kimyasal Yapı",
+     "v_en": "Advanced Silane Polymer",
+     "v_tr": "Gelişmiş Silan Polimeri"
+    },
+    {
+     "k_en": "Consistency",
+     "k_tr": "Kıvam",
+     "v_en": "Paste",
+     "v_tr": "Macun"
+    },
+    {
+     "k_en": "Colours",
+     "k_tr": "Renkler",
+     "v_en": "Black, grey, (white)",
+     "v_tr": "Siyah, gri, (beyaz)"
+    },
+    {
+     "k_en": "Extrusion Rate",
+     "k_tr": "Sıkma Hızı",
+     "v_en": "230 g/min",
+     "v_tr": "230 g/dk"
+    },
+    {
+     "k_en": "Skin Formation",
+     "k_tr": "Yüzey Kuruma Süresi",
+     "v_en": "5 min",
+     "v_tr": "5 dakika"
+    },
+    {
+     "k_en": "Tack Free Time",
+     "k_tr": "Yapışkanlık Bitiş Süresi",
+     "v_en": "25 min",
+     "v_tr": "25 dakika"
+    },
+    {
+     "k_en": "Curing Speed (25°C / 65% RH)",
+     "k_tr": "Kürleşme Hızı (25°C / %65 nem)",
+     "v_en": "3 mm in 24 h",
+     "v_tr": "24 saatte 3 mm"
+    },
+    {
+     "k_en": "Hardness, Shore A",
+     "k_tr": "Shore A Sertliği",
+     "v_en": "39",
+     "v_tr": "39"
+    },
+    {
+     "k_en": "Density",
+     "k_tr": "Yoğunluk",
+     "v_en": "1.25 g/ml",
+     "v_tr": "1,25 g/ml"
+    },
+    {
+     "k_en": "Tensile Strength",
+     "k_tr": "Çekme Mukavemeti",
+     "v_en": "1.7 N/mm²",
+     "v_tr": "1,7 N/mm²"
+    },
+    {
+     "k_en": "Adhesion to Teak",
+     "k_tr": "Teak'e Yapışma",
+     "v_en": "3.00 N/mm²",
+     "v_tr": "3,00 N/mm²"
+    },
+    {
+     "k_en": "Elongation at Break",
+     "k_tr": "Kopmada Uzama",
+     "v_en": "670%",
+     "v_tr": "%670"
+    },
+    {
+     "k_en": "Temperature Resistance",
+     "k_tr": "Sıcaklık Dayanımı",
+     "v_en": "-30 °C to 150 °C",
+     "v_tr": "-30 °C ile 150 °C arası"
+    },
+    {
+     "k_en": "Application Temperature",
+     "k_tr": "Uygulama Sıcaklığı",
+     "v_en": "5 °C to 45 °C",
+     "v_tr": "5 °C ile 45 °C arası"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "100 ml minisausage, 24 pcs/box",
+     "tr": "100 ml mini sosis, kutu başına 24 adet"
+    },
+    {
+     "en": "600 ml sausage, 12 pcs/box",
+     "tr": "600 ml sosis, kutu başına 12 adet"
+    },
+    {
+     "en": "Colours: black, grey, (white)",
+     "tr": "Renkler: siyah, gri, (beyaz)"
+    }
+   ],
+   "features": [
+    {
+     "en": "Requires no primer, no primer allowed",
+     "tr": "Astar gerektirmez, astar kullanımına izin verilmez"
+    },
+    {
+     "en": "Remains flexible – will not shrink, crack, crumble or dry out",
+     "tr": "Esnekliğini korur – küçülmez, çatlamaz, ufalanmaz veya kurumaz"
+    },
+    {
+     "en": "Long-life reliability – 10 years guarantee",
+     "tr": "Uzun ömürlü güvenilirlik – 10 yıl garanti"
+    },
+    {
+     "en": "Resists staining, mildew, spotting and colour change",
+     "tr": "Lekelenmeye, küflenmeye, benek oluşumuna ve renk değişimine dayanıklıdır"
+    },
+    {
+     "en": "Sandable, without air bubbles or unsightly voids",
+     "tr": "Hava kabarcığı ve çirkin boşluklar oluşturmadan zımparalanabilir"
+    },
+    {
+     "en": "Fast-curing formula – deck walkable the next day",
+     "tr": "Hızlı kürleşen formül – güverte ertesi gün üzerinde yürünebilir hale gelir"
+    }
+   ],
+   "video_url": "https://www.youtube.com/watch?v=xhd5PG7CRV0",
+   "image_url": "/assets/images/products/tsc-plus.jpg",
+   "tag_tr": "Öne Çıkan Ürün",
+   "tag_en": "Featured Product",
+   "icon": "anchor",
+   "featured": true,
+   "published": true,
+   "sort_order": 6,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "teak-deck",
+    "title_en": "Teak Deck Systems",
+    "title_tr": "Teak Deck Sistemleri"
+   }
+  },
+  {
+   "id": "dfdac8ea-7c68-415a-824c-cf2a61d64276",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "slug": "tlb-flex",
+   "title_tr": "TLB Flex",
+   "title_en": "TLB Flex",
+   "summary_tr": "Teak güverte yapıştırma sistemlerinde kullanılan esnek, yüksek mukavemetli bağlayıcı.",
+   "summary_en": "A flexible, high-strength adhesive used in teak deck bonding systems.",
+   "body_tr": "TLB Flex, SMX hibrit polimer bazlı, elastik, tek bileşenli bir yüzey yapıştırıcısıdır; nötrdür, neredeyse kokusuzdur, izosiyanat ve çözücü içermez. Nem etkisiyle kalıcı olarak esnek bir kütleye dönüşerek kürleşir; teak güverte, mantar güverte ve sentetik güverte kaplamalarının GRP, alüminyum ve çelik gibi tipik yat yüzeylerine — her iki yönde de astarsız olarak (sentetik teak hariç) — yapıştırılmasında kullanılır.",
+   "body_en": "TLB Flex is an elastic, one-part area-adhesive based on SMX hybrid polymer that is neutral, virtually odourless, and free of isocyanate and solvents. It cures under humidity to a permanently flexible mass and is used to bond teak decks, cork decks and synthetic decks onto typical yacht surfaces such as GRP, aluminium and steel — in both directions, without a primer (except for synthetic teak).",
+   "specs": [
+    {
+     "k_en": "Chemical Base",
+     "k_tr": "Kimyasal Yapı",
+     "v_en": "MS Hybrid Polymer",
+     "v_tr": "MS Hibrit Polimer"
+    },
+    {
+     "k_en": "Application Temperature",
+     "k_tr": "Uygulama Sıcaklığı",
+     "v_en": "10 °C to 35 °C",
+     "v_tr": "10 °C ile 35 °C arası"
+    },
+    {
+     "k_en": "Density",
+     "k_tr": "Yoğunluk",
+     "v_en": "1.7 g/ml",
+     "v_tr": "1,7 g/ml"
+    },
+    {
+     "k_en": "Durometer Hardness, Shore A",
+     "k_tr": "Shore A Sertliği",
+     "v_en": "55",
+     "v_tr": "55"
+    },
+    {
+     "k_en": "Skin Time",
+     "k_tr": "Yüzey Kuruma Süresi",
+     "v_en": "45 min",
+     "v_tr": "45 dakika"
+    },
+    {
+     "k_en": "Can Be Loaded After",
+     "k_tr": "Yük Taşıma Süresi",
+     "v_en": "15 h",
+     "v_tr": "15 saat"
+    },
+    {
+     "k_en": "Shelf Life (5°C–25°C)",
+     "k_tr": "Raf Ömrü (5°C–25°C)",
+     "v_en": "18 months",
+     "v_tr": "18 ay"
+    },
+    {
+     "k_en": "Temperature Resistance After Cure",
+     "k_tr": "Kürleşme Sonrası Sıcaklık Dayanımı",
+     "v_en": "-30 °C to +90 °C",
+     "v_tr": "-30 °C ile +90 °C arası"
+    },
+    {
+     "k_en": "Shear Strength",
+     "k_tr": "Kesme Mukavemeti",
+     "v_en": "1.4 N/mm²",
+     "v_tr": "1,4 N/mm²"
+    },
+    {
+     "k_en": "Ultimate Tensile Strength",
+     "k_tr": "Nihai Çekme Mukavemeti",
+     "v_en": "2.0 N/mm²",
+     "v_tr": "2,0 N/mm²"
+    },
+    {
+     "k_en": "Max. Strain",
+     "k_tr": "Maks. Uzama",
+     "v_en": "150%",
+     "v_tr": "%150"
+    },
+    {
+     "k_en": "Minimum Layer Thickness",
+     "k_tr": "Minimum Katman Kalınlığı",
+     "v_en": "> 1.5 mm",
+     "v_tr": "> 1,5 mm"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "12 × 600 ml",
+     "tr": "12 × 600 ml"
+    },
+    {
+     "en": "Colour: black",
+     "tr": "Renk: siyah"
+    }
+   ],
+   "features": [
+    {
+     "en": "Very long open time, up to 45 min",
+     "tr": "Çok uzun açık kalma süresi, 45 dakikaya kadar"
+    },
+    {
+     "en": "Very good adherence to teak and other woods",
+     "tr": "Teak ve diğer ahşaplara çok iyi yapışma"
+    },
+    {
+     "en": "Very good adherence to cork and PVC",
+     "tr": "Mantar ve PVC'ye çok iyi yapışma"
+    },
+    {
+     "en": "Very good adherence to CFK, metal and wood",
+     "tr": "Karbon fiber, metal ve ahşaba çok iyi yapışma"
+    },
+    {
+     "en": "No primer needed, except for synthetic teak",
+     "tr": "Sentetik teak hariç astar gerekmez"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/tlb-flex.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "anchor",
+   "featured": false,
+   "published": true,
+   "sort_order": 7,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "teak-deck",
+    "title_en": "Teak Deck Systems",
+    "title_tr": "Teak Deck Sistemleri"
+   }
+  },
+  {
+   "id": "45d80070-184b-403f-bfaf-547ac378bee1",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "slug": "synteak-activator",
+   "title_tr": "Synteak Activator",
+   "title_en": "Synteak Activator",
+   "summary_tr": "Sentetik teak (suni teak) uygulamalarında yüzey hazırlığı için özel aktivatör astar.",
+   "summary_en": "A special activator primer for surface preparation in synthetic teak applications.",
+   "body_tr": "Synteak Activator (SA), tek bileşenli, çözücü bazlı bir yapışma güçlendiricisidir. Gözeneksiz yüzeyleri yağdan arındırır ve PVC ile PUR kaplamaların Tikalflex TLB Flex, Contact 12, TSCplus ve diğer üreticilerin birçok yapıştırıcısıyla mükemmel kimyasal bağ kurmasını sağlar.",
+   "body_en": "Synteak Activator (SA) is a one-component, solvent-based adhesion promoter. It degreases non-porous surfaces and enables excellent chemical bonding of PVC and PUR coverings with Tikalflex TLB Flex, Contact 12, TSCplus and many adhesives from other manufacturers.",
+   "specs": [
+    {
+     "k_en": "Basis",
+     "k_tr": "Kimyasal Yapı",
+     "v_en": "Solvent with additives",
+     "v_tr": "Katkı maddeli çözücü"
+    },
+    {
+     "k_en": "Consistency",
+     "k_tr": "Kıvam",
+     "v_en": "Liquid",
+     "v_tr": "Sıvı"
+    },
+    {
+     "k_en": "Reaction",
+     "k_tr": "Reaksiyon",
+     "v_en": "Physical curing",
+     "v_tr": "Fiziksel kürleşme"
+    },
+    {
+     "k_en": "Colour",
+     "k_tr": "Renk",
+     "v_en": "Transparent",
+     "v_tr": "Şeffaf"
+    },
+    {
+     "k_en": "Reaction Time",
+     "k_tr": "Reaksiyon Süresi",
+     "v_en": "5–7 min",
+     "v_tr": "5–7 dakika"
+    },
+    {
+     "k_en": "Spec. Density",
+     "k_tr": "Özgül Yoğunluk",
+     "v_en": "0.78 g/ml",
+     "v_tr": "0,78 g/ml"
+    },
+    {
+     "k_en": "Application Temperature",
+     "k_tr": "Uygulama Sıcaklığı",
+     "v_en": "5 °C – 30 °C",
+     "v_tr": "5 °C – 30 °C"
+    },
+    {
+     "k_en": "Shelf Life",
+     "k_tr": "Raf Ömrü",
+     "v_en": "24 months",
+     "v_tr": "24 ay"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "6 × 500 ml tin",
+     "tr": "6 × 500 ml teneke kutu"
+    },
+    {
+     "en": "Colour: transparent",
+     "tr": "Renk: şeffaf"
+    }
+   ],
+   "features": [
+    {
+     "en": "Adhesion promoter for PVC, PUR etc.",
+     "tr": "PVC, PUR vb. için yapışma güçlendirici"
+    },
+    {
+     "en": "Degreases surfaces",
+     "tr": "Yüzeyleri yağdan arındırır"
+    },
+    {
+     "en": "Rapid curing, approx. 5 min",
+     "tr": "Hızlı kürleşme, yaklaşık 5 dakika"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/synteak-activator.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "anchor",
+   "featured": false,
+   "published": true,
+   "sort_order": 8,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "teak-deck",
+    "title_en": "Teak Deck Systems",
+    "title_tr": "Teak Deck Sistemleri"
+   }
+  },
+  {
+   "id": "e4dc44d5-899f-4bce-8797-a2c9a4af7f70",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "slug": "cork-teak-protect",
+   "title_tr": "Cork+ Teak Protect",
+   "title_en": "Cork+ Teak Protect",
+   "summary_tr": "Teak yüzeyleri UV ışınlarına ve neme karşı koruyan mantar bazlı koruyucu kaplama.",
+   "summary_en": "A cork-based protective coating that shields teak surfaces from UV rays and moisture.",
+   "body_tr": "Tikal Cork+ Teak Protect, gemilerde ve diğer ortamlardaki teak ve mantar güverteler için düşük viskoziteli, mat, şeffaf bir koruyucu kaplamadır. Yüzeyleri kirden korur, kaymayı önler ve UV kaynaklı yüzey hasarını azaltır. Fırça, rulo, fırça makinesi veya vakum yöntemiyle seyreltilmeden uygulanır; aşınma durumuna bağlı olarak yaklaşık her 12–24 ayda bir tekrar uygulanmalıdır.",
+   "body_en": "Tikal Cork+ Teak Protect is a low-viscosity, matt, transparent sealant for teak and cork decks on ships and other environments. It protects surfaces from dirt, provides anti-slip properties and reduces UV damage. Applied undiluted with brushes, rollers, brush machines or a vacuum process, it should be reapplied roughly every 12–24 months depending on wear.",
+   "specs": [
+    {
+     "k_en": "Chemical Base",
+     "k_tr": "Kimyasal Yapı",
+     "v_en": "Acrylic-alkyd resin combination",
+     "v_tr": "Akrilik-alkid reçine kombinasyonu"
+    },
+    {
+     "k_en": "Resistance",
+     "k_tr": "Dayanıklılık",
+     "v_en": "UV resistant, weather resistant",
+     "v_tr": "UV'ye ve hava koşullarına dayanıklı"
+    },
+    {
+     "k_en": "Colour",
+     "k_tr": "Renk",
+     "v_en": "Translucent – matt",
+     "v_tr": "Yarı saydam – mat"
+    },
+    {
+     "k_en": "Density",
+     "k_tr": "Yoğunluk",
+     "v_en": "1.03 kg/l",
+     "v_tr": "1,03 kg/l"
+    },
+    {
+     "k_en": "Consumption",
+     "k_tr": "Sarfiyat",
+     "v_en": "80–120 ml/m² (undiluted)",
+     "v_tr": "80–120 ml/m² (seyreltilmeden)"
+    },
+    {
+     "k_en": "Application Temperature",
+     "k_tr": "Uygulama Sıcaklığı",
+     "v_en": "15–25 °C / 60% RH",
+     "v_tr": "15–25 °C / %60 bağıl nem"
+    },
+    {
+     "k_en": "Dry",
+     "k_tr": "Kuruma Süresi",
+     "v_en": "approx. 30 min",
+     "v_tr": "yaklaşık 30 dakika"
+    },
+    {
+     "k_en": "Shelf Life",
+     "k_tr": "Raf Ömrü",
+     "v_en": "24 months, cool & frost-protected storage",
+     "v_tr": "24 ay, serin ve dondan korunmuş ortamda"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "8 × 750 ml bottles",
+     "tr": "8 × 750 ml şişe"
+    },
+    {
+     "en": "Colour: translucent – matt",
+     "tr": "Renk: yarı saydam – mat"
+    }
+   ],
+   "features": [
+    {
+     "en": "Ready-to-use",
+     "tr": "Kullanıma hazır"
+    },
+    {
+     "en": "Easy to apply",
+     "tr": "Kolay uygulanır"
+    },
+    {
+     "en": "Prevents dirt",
+     "tr": "Kirlenmeyi önler"
+    },
+    {
+     "en": "Slip-resistant",
+     "tr": "Kaymayı önler"
+    }
+   ],
+   "video_url": null,
+   "image_url": "https://bawkhuehmbskhjikjztg.supabase.co/storage/v1/object/public/site-images/products/img-1788330377866-udt8gm.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "anchor",
+   "featured": false,
+   "published": true,
+   "sort_order": 9,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "teak-deck",
+    "title_en": "Teak Deck Systems",
+    "title_tr": "Teak Deck Sistemleri"
+   }
+  },
+  {
+   "id": "bbbba23a-68b6-42cf-97b8-3c5b9882d964",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "slug": "teak-cleaner",
+   "title_tr": "Teak Cleaner",
+   "title_en": "Teak Cleaner",
+   "summary_tr": "Teak güvertelerde derinlemesine temizlik yapan, gri lekeleri gideren özel temizleyici.",
+   "summary_en": "A deep-cleaning solution that removes grey staining from teak decks.",
+   "body_tr": "Teak Cleaner Liquid, teak, mantar ve PVC güverteler için kullanıma hazır sıvı bir temizleyicidir; TSCplus ve TBJ 30 ile birlikte kullanıma uygundur. Teak Cleaner Powder Scrub ise aynı yüzeyler için granül aşındırıcı bir temizleyicidir. Her ikisi de teak'i canlandırır ve taze bir görünüm kazandırır, sert kimyasal içermeyen çevre dostu bir formüle sahiptir ve MARPOL uyumludur.",
+   "body_en": "Teak Cleaner Liquid is a ready-to-use liquid cleaner for teak, cork and PVC decks, well suited for use alongside TSCplus and TBJ 30. Teak Cleaner Powder Scrub is a granular abrasive cleaner for the same surfaces. Both brighten teak and give it a fresh look, use an environmentally friendly formula without harsh chemicals, and are MARPOL compliant.",
+   "specs": [],
+   "packaging": [
+    {
+     "en": "Liquid: 1 L bottle",
+     "tr": "Sıvı: 1 L şişe"
+    },
+    {
+     "en": "Liquid: 5 L canister",
+     "tr": "Sıvı: 5 L bidon"
+    },
+    {
+     "en": "Powder: 10 kg bucket",
+     "tr": "Toz: 10 kg kova"
+    },
+    {
+     "en": "Colour: transparent",
+     "tr": "Renk: şeffaf"
+    }
+   ],
+   "features": [
+    {
+     "en": "Tough on dirt, gentle on teak and PVC decks",
+     "tr": "Kire karşı güçlü, teak ve PVC güvertelere karşı hassas"
+    },
+    {
+     "en": "Brightens teak and gives it a fresh look",
+     "tr": "Teak'i canlandırır ve taze bir görünüm kazandırır"
+    },
+    {
+     "en": "Environmentally friendly, without harsh chemicals",
+     "tr": "Sert kimyasallar içermeyen çevre dostu formül"
+    },
+    {
+     "en": "MARPOL compliant",
+     "tr": "MARPOL uyumlu"
+    },
+    {
+     "en": "Compatible with TSCplus and TBJ 30",
+     "tr": "TSCplus ve TBJ 30 ile uyumlu"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/teak-cleaner.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "anchor",
+   "featured": false,
+   "published": true,
+   "sort_order": 10,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "teak-deck",
+    "title_en": "Teak Deck Systems",
+    "title_tr": "Teak Deck Sistemleri"
+   }
+  },
+  {
+   "id": "1051228f-69ce-451d-9212-49ffd1af210d",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "slug": "tlb-pox",
+   "title_tr": "TLB Pox",
+   "title_en": "TLB Pox",
+   "summary_tr": "Teak onarımlarında kullanılan, yüksek yapışma mukavemetine sahip iki bileşenli epoksi dolgu sistemi.",
+   "summary_en": "A two-component epoxy filling system with high bond strength, used for teak repairs.",
+   "body_tr": "TLB Pox, teak güvertelerin çelik, alüminyum veya fiberglas yat güvertelerine seviyelendirilerek yapıştırılması için iki bileşenli bir epoksi reçine sistemidir. Teak, fiberglas ve metale mükemmel yapışma sağlar, vakum infüzyon yöntemine uygundur, yüksek uzama kapasitesine sahiptir ve çok hafiftir (0,65 kg/litre); 1:1 kolay karışım oranına ve 1-2 saatlik çok uzun açık kalma süresine sahiptir.",
+   "body_en": "TLB Pox is a two-component epoxy resin system for levelling and bonding teak decks to steel, aluminium or fibreglass yacht decks. It offers excellent adhesion to teak, fibreglass and metal, is suitable for vacuum infusion, highly extensible, and very lightweight (0.65 kg/litre), with an easy 1:1 mixing ratio and a very long open time of 1–2 hours.",
+   "specs": [
+    {
+     "k_en": "Adhesion",
+     "k_tr": "Yapışma",
+     "v_en": "Excellent adhesion to teak, fibreglass and metal",
+     "v_tr": "Teak, fiberglas ve metale mükemmel yapışma"
+    },
+    {
+     "k_en": "Application",
+     "k_tr": "Uygulama",
+     "v_en": "Suitable for vacuum infusion",
+     "v_tr": "Vakum infüzyona uygun"
+    },
+    {
+     "k_en": "Density",
+     "k_tr": "Yoğunluk",
+     "v_en": "0.65 kg/l",
+     "v_tr": "0,65 kg/l"
+    },
+    {
+     "k_en": "Min. Application Temperature",
+     "k_tr": "Min. Uygulama Sıcaklığı",
+     "v_en": "10 °C",
+     "v_tr": "10 °C"
+    },
+    {
+     "k_en": "Mixing Ratio",
+     "k_tr": "Karışım Oranı",
+     "v_en": "A:B = 1:1",
+     "v_tr": "A:B = 1:1"
+    },
+    {
+     "k_en": "Levelling Capacity",
+     "k_tr": "Seviyelendirme Kapasitesi",
+     "v_en": "up to 35 mm",
+     "v_tr": "35 mm'ye kadar"
+    },
+    {
+     "k_en": "Open Time",
+     "k_tr": "Açık Kalma Süresi",
+     "v_en": "1–2 hours",
+     "v_tr": "1–2 saat"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "2 × 20 litre, MOQ 1/2 pallet",
+     "tr": "2 × 20 litre, min. sipariş 1/2 palet"
+    },
+    {
+     "en": "Colour: bright yellow",
+     "tr": "Renk: parlak sarı"
+    }
+   ],
+   "features": [
+    {
+     "en": "Excellent adhesion to teak, fibreglass and metal",
+     "tr": "Teak, fiberglas ve metale mükemmel yapışma"
+    },
+    {
+     "en": "Suitable for vacuum infusion",
+     "tr": "Vakum infüzyona uygun"
+    },
+    {
+     "en": "Highly extensible",
+     "tr": "Yüksek uzama kapasitesi"
+    },
+    {
+     "en": "Very lightweight (0.65 kg/litre)",
+     "tr": "Çok hafif (0,65 kg/litre)"
+    },
+    {
+     "en": "Easy to mix (A:B = 1:1)",
+     "tr": "Kolay karışım (A:B = 1:1)"
+    },
+    {
+     "en": "Levelling up to 35 mm",
+     "tr": "35 mm'ye kadar seviyelendirme"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/tlb-pox.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "anchor",
+   "featured": false,
+   "published": true,
+   "sort_order": 11,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "teak-deck",
+    "title_en": "Teak Deck Systems",
+    "title_tr": "Teak Deck Sistemleri"
+   }
+  },
+  {
+   "id": "49587f5e-a019-426f-9c79-c3b6321e3101",
+   "category_id": "1857103d-465e-46b4-83b1-03397ffdcbda",
+   "slug": "cartridge-guns",
+   "title_tr": "Kartuş ve Tüp Tabancaları",
+   "title_en": "Cartridge & Tube Guns",
+   "summary_tr": "Tikalflex ve diğer kartuş/tüp ambalajlı ürünler için profesyonel, ergonomik uygulama tabancaları.",
+   "summary_en": "Professional, ergonomic application guns for Tikalflex and other cartridge/tube packaged products.",
+   "body_tr": "Tikalflex ve diğer kartuş/tüp ambalajlı Tikal ürünlerinin düzgün ve kontrollü şekilde uygulanmasını sağlayan profesyonel tabancalardır.",
+   "body_en": "Professional guns that allow smooth, controlled application of Tikalflex and other cartridge/tube packaged Tikal products.",
+   "specs": [
+    {
+     "k_en": "Thrust Ratio",
+     "k_tr": "İtme Oranı",
+     "v_en": "17:1",
+     "v_tr": "17:1"
+    },
+    {
+     "k_en": "HQ 310 Capacity",
+     "k_tr": "HQ 310 Kapasitesi",
+     "v_en": "For 310 ml cartridges",
+     "v_tr": "310 ml kartuşlar için"
+    },
+    {
+     "k_en": "HQ 600 Capacity",
+     "k_tr": "HQ 600 Kapasitesi",
+     "v_en": "For 310 ml cartridges & 600 ml sausages",
+     "v_tr": "310 ml kartuş ve 600 ml sosis ambalaj için"
+    }
+   ],
+   "packaging": [
+    {
+     "en": "HQ 310 – 5 pcs",
+     "tr": "HQ 310 – 5 adet"
+    },
+    {
+     "en": "HQ 600 – 5 pcs",
+     "tr": "HQ 600 – 5 adet"
+    },
+    {
+     "en": "Colours: HQ 310 black, HQ 600 aluminium",
+     "tr": "Renkler: HQ 310 siyah, HQ 600 alüminyum"
+    }
+   ],
+   "features": [
+    {
+     "en": "Suitable for all adhesives and sealants (MS-polymer, acrylates, silicones)",
+     "tr": "Tüm yapıştırıcı ve dolgu macunları için uygundur (MS Polimer, akrilat, silikon)"
+    },
+    {
+     "en": "Double slide bearings for smooth-running function",
+     "tr": "Yumuşak çalışma için çift kızak yataklı tasarım"
+    },
+    {
+     "en": "For high viscosity dispensing material",
+     "tr": "Yüksek viskoziteli malzemeler için uygundur"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/hq-cartridge-guns.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "tool",
+   "featured": false,
+   "published": true,
+   "sort_order": 12,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "aletler-ve-aksesuarlar",
+    "title_en": "Tools & Accessories",
+    "title_tr": "Aletler ve Aksesuarlar"
+   }
+  },
+  {
+   "id": "e8ad4895-1e2b-468d-baad-b5b34a90ef90",
+   "category_id": "1857103d-465e-46b4-83b1-03397ffdcbda",
+   "slug": "joint-tool",
+   "title_tr": "Derz Aleti (Joint Tool)",
+   "title_en": "Joint Tool",
+   "summary_tr": "Mastik ve dolgu derzlerinin düzgün, profesyonel bir görünüm kazanması için özel şekillendirme aleti.",
+   "summary_en": "A special shaping tool for a clean, professional finish on sealant and filler joints.",
+   "body_tr": "5 parçalık Joint Tool (Derz Aleti) seti, birçok farklı derz dolgusu tipini profesyonel ve uzman kalitesinde bitirmenizi sağlar — herhangi bir ayırıcı madde gerekmez. Tikalflex MS Polimer gibi esnek dolgu malzemeleriyle olduğu kadar banyo silikonları, PUR yapıştırıcılar veya akrilik yapıştırıcılarla da kullanılabilir; teknede, karavanda veya evde iç veya dış mekan derzlerinde kullanılabilir. Fazla pratik gerektirmeden genleşme derzleri, teak güverte derzleri, üst dolgular ve pahları ustaca tamamlayabilirsiniz: malzemeyi aletin düz yüzeyiyle uygulayın ve kuru bir bezle temizleyin.",
+   "body_en": "The Joint Tool set of 5 lets you finish many different types of joint seals professionally and with expert results — no release agent needed. It works with flexible sealants such as Tikalflex MS Polymer as well as bathroom silicones, PUR adhesives or acrylic adhesives, for joints inside or outside, on a boat, in a caravan or at home. Without much practice you can master expansion joints, teak deck joints, top seals and chamfers: simply apply the material with the flat side of the tool and clean it with a dry cloth.",
+   "specs": [],
+   "packaging": [
+    {
+     "en": "25 packs of 5",
+     "tr": "25 paket × 5 adet"
+    },
+    {
+     "en": "Colour: yellow",
+     "tr": "Renk: sarı"
+    }
+   ],
+   "features": [
+    {
+     "en": "Reusable",
+     "tr": "Tekrar kullanılabilir"
+    },
+    {
+     "en": "No release agent needed",
+     "tr": "Ayırıcı madde gerektirmez"
+    },
+    {
+     "en": "Works with MS Polymer, silicone, PUR and acrylic sealants",
+     "tr": "MS Polimer, silikon, PUR ve akrilik dolgu malzemeleriyle uyumlu"
+    },
+    {
+     "en": "Suitable for expansion joints, teak deck joints, top seals and chamfers",
+     "tr": "Genleşme derzleri, teak güverte derzleri, üst dolgular ve pahlar için uygun"
+    }
+   ],
+   "video_url": null,
+   "image_url": "https://bawkhuehmbskhjikjztg.supabase.co/storage/v1/object/public/site-images/products/img-1788329935453-q3bolq.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "tool",
+   "featured": false,
+   "published": true,
+   "sort_order": 13,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "aletler-ve-aksesuarlar",
+    "title_en": "Tools & Accessories",
+    "title_tr": "Aletler ve Aksesuarlar"
+   }
+  },
+  {
+   "id": "1239c332-cdd5-41f0-bc74-a5ff5d76a76e",
+   "category_id": "1857103d-465e-46b4-83b1-03397ffdcbda",
+   "slug": "magic-clean",
+   "title_tr": "Magic Clean",
+   "title_en": "Magic Clean",
+   "summary_tr": "Uygulama sonrası el ve yüzeylerde kalan yapıştırıcı/mastik artıklarını kolayca temizleyen özel temizlik ürünü.",
+   "summary_en": "A special cleaning product that easily removes leftover adhesive/sealant residue from hands and surfaces after application.",
+   "body_tr": "Magic Clean, endüstriyel kalitede son derece etkili bir temizlik silgisidir — kimyasal yok, temizlik maddesi yok, nano teknoloji yok, mikrofiber yok, sadece sihir var. GRP (fiberglas), camlar, şişme botlar, usturmaçalar, brandalar, metal, yelkenler, deri ve ev yüzeylerindeki inatçı lekeleri kolayca giderir. Nemlendirip kirli yüzeyi ovmanız yeterlidir; kullanım sonrasında ve tekrar kullanmadan önce temiz suyla iyice durulanmalıdır. Yüksek parlaklıkta boya gibi hassas yüzeylerde önce göze çarpmayan bir alanda test edilmelidir.",
+   "body_en": "Magic Clean is a highly effective cleaning eraser in industrial quality — no chemicals, no cleaning agents, no nano-tech, no microfibres, just magic. It easily removes stubborn stains from GRP, windows, inflatable dinghies, fenders, covers, metal, sails, leather and household surfaces. Simply moisten it and rub the dirty surface, rinsing thoroughly with clear water after use and between cycles. On sensitive surfaces such as high-gloss paint, test first in an inconspicuous area.",
+   "specs": [],
+   "packaging": [
+    {
+     "en": "Pack of 4: 4 pcs, 12 × 6.5 × 4 cm sponge",
+     "tr": "4'lü paket: 4 adet, 12 × 6,5 × 4 cm sünger"
+    },
+    {
+     "en": "Set of 2 pads with grip: 12 × 3.5 × 20 cm, with fleece and grip",
+     "tr": "Tutamaçlı 2'li ped seti: 12 × 3,5 × 20 cm, polar ve tutamaçlı"
+    }
+   ],
+   "features": [
+    {
+     "en": "No chemicals or cleaning agents needed, just water",
+     "tr": "Kimyasal veya temizlik maddesi gerekmez, sadece su yeterlidir"
+    },
+    {
+     "en": "No nano-tech, no microfibres",
+     "tr": "Nano teknoloji yok, mikrofiber yok"
+    },
+    {
+     "en": "No extra scrubbing effort required",
+     "tr": "Fazladan güç veya çaba gerektirmez"
+    },
+    {
+     "en": "Removes stubborn stains from GRP, glass, metal, leather, sails and more",
+     "tr": "GRP, cam, metal, deri, yelken ve daha fazlasındaki inatçı lekeleri giderir"
+    }
+   ],
+   "video_url": null,
+   "image_url": "/assets/images/products/magic-clean.jpg",
+   "tag_tr": null,
+   "tag_en": null,
+   "icon": "tool",
+   "featured": false,
+   "published": true,
+   "sort_order": 14,
+   "created_at": "2026-08-31T07:26:46.359912+00:00",
+   "updated_at": "2026-08-31T07:26:46.359912+00:00",
+   "categories": {
+    "slug": "aletler-ve-aksesuarlar",
+    "title_en": "Tools & Accessories",
+    "title_tr": "Aletler ve Aksesuarlar"
+   }
+  }
+ ],
+ "documents": [
+  {
+   "id": "e34085cf-7b5a-469a-80f9-98ecbbee7b2c",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikalflex-contact-12-tds.pdf",
+   "sort_order": 1,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "fcc19c02-ff42-469e-842f-b8f02d004002",
+   "links": [
+    {
+     "url": "/assets/documents/tikalflex-contact-12-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/04/ENG-C12-Tech-Info.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/04/GER-C12-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/04/FRA-C12-Tech-Info.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    }
+   ]
+  },
+  {
+   "id": "a3589eaf-4b87-4dc2-bc02-2c9f425ca8e3",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Güvenlik Bilgi Formu (SDS)",
+   "title_en": "Safety Data Sheet (SDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikalflex-contact-12-sds.pdf",
+   "sort_order": 2,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "fcc19c02-ff42-469e-842f-b8f02d004002",
+   "links": [
+    {
+     "url": "/assets/documents/tikalflex-contact-12-sds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/ENG-MSDS-C12-C10.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/GER-MSDS-C12-C10.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/FRA-MSDS-C12-C10.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/GRE-MSDS-C12-C10.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/NL-MSDS-C12-C10.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/ESP-MSDS-C12-C10.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/ITA-MSDS-C12-C10.pdf",
+     "lang": "IT",
+     "label": "İtalyanca (IT)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/POR-MSDS-C12-C10.pdf",
+     "lang": "PT",
+     "label": "Portekizce (PT)"
+    }
+   ]
+  },
+  {
+   "id": "863a9cd9-583b-483f-b797-5f7a4a6ffe69",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Gıda ile Temas Uygunluk Belgesi",
+   "title_en": "Food Contact Compliance Certificate",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "https://www.tikal-online.de/wp-content/uploads/2018/08/Lebensmittel-Unbedenklichkeit.pdf",
+   "sort_order": 3,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "fcc19c02-ff42-469e-842f-b8f02d004002",
+   "links": [
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/Lebensmittel-Unbedenklichkeit.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    }
+   ]
+  },
+  {
+   "id": "8713c857-fab0-4530-b880-d43bd34099bc",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikalflex-clear-10-tds.pdf",
+   "sort_order": 4,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "d61eff63-1391-4b22-a566-8f769034260a",
+   "links": [
+    {
+     "url": "/assets/documents/tikalflex-clear-10-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/ENG-C10-Tech-Info.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/GER-C10-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/FRA-C10-Tech-Info.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/GRE-Clear-10-Tech-Info.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "/assets/documents/tikalflex-c10-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir - Eski Kod C10 (PDF)"
+    }
+   ]
+  },
+  {
+   "id": "8a2e1e3b-50d6-4f99-8d95-3f20802307e2",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Güvenlik Bilgi Formu (SDS)",
+   "title_en": "Safety Data Sheet (SDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikalflex-clear-10-sds.pdf",
+   "sort_order": 5,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "d61eff63-1391-4b22-a566-8f769034260a",
+   "links": [
+    {
+     "url": "/assets/documents/tikalflex-clear-10-sds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/ENG-MSDS-C12-C10.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/GER-MSDS-C12-C10.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/FRA-MSDS-C12-C10.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/GRE-MSDS-C12-C10.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/NL-MSDS-C12-C10.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/ESP-MSDS-C12-C10.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/ITA-MSDS-C12-C10.pdf",
+     "lang": "IT",
+     "label": "İtalyanca (IT)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/09/POR-MSDS-C12-C10.pdf",
+     "lang": "PT",
+     "label": "Portekizce (PT)"
+    }
+   ]
+  },
+  {
+   "id": "461f1f43-2e23-4fea-b53b-2360c5eff3e0",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikalflex-pcw14-tds.pdf",
+   "sort_order": 6,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "ecf518ba-86be-4d73-935f-01a1abc4916a",
+   "links": [
+    {
+     "url": "/assets/documents/tikalflex-pcw14-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/ENG-PCW14-Tech-Info.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/GER-PCW14-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "f8eba3fa-c984-4983-a6cf-12f2e7ce6518",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Güvenlik Bilgi Formu (SDS)",
+   "title_en": "Safety Data Sheet (SDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikalflex-pcw14-sds.pdf",
+   "sort_order": 7,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "ecf518ba-86be-4d73-935f-01a1abc4916a",
+   "links": [
+    {
+     "url": "/assets/documents/tikalflex-pcw14-sds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/02/ENG-MSDS-PCW14.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/02/GER-MSDS-PCW14.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "2445dd53-c3cc-4fba-bc9c-2cc023f2b412",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikalflex-tbj30-tds.pdf",
+   "sort_order": 8,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "ac32d264-2074-4995-aab6-2af7f43d496e",
+   "links": [
+    {
+     "url": "/assets/documents/tikalflex-tbj30-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/03/ENG-TBJ30-Tech-Info-1.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/GER-TBJ30-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "1ed4e9c5-8df9-4fcd-a959-4ee31ce23654",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Güvenlik Bilgi Formu (SDS)",
+   "title_en": "Safety Data Sheet (SDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikalflex-tbj30-sds.pdf",
+   "sort_order": 9,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "ac32d264-2074-4995-aab6-2af7f43d496e",
+   "links": [
+    {
+     "url": "/assets/documents/tikalflex-tbj30-sds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/TURK-MSDS-TBJ30.pdf",
+     "lang": "TR",
+     "label": "Türkçe (TR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/ENG-MSDS-TBJ30.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/GER-MSDS-TBJ30.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/FRA-MSDS-TBJ30.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/GRE-MSDS-TBJ30.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/NED-MSDS-TBJ30.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/ESP-MSDS-TBJ30.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/ITA-MSDS-TBJ30.pdf",
+     "lang": "IT",
+     "label": "İtalyanca (IT)"
+    }
+   ]
+  },
+  {
+   "id": "b7e1f3f6-9e89-4587-ad98-4f5bfdcc0659",
+   "category_id": "bdf3d812-e001-4d69-b88b-6c6621396af7",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "https://www.tikal-online.de/wp-content/uploads/2022/07/ENG-CW-Tech-Info.pdf",
+   "sort_order": 10,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "855e54a9-202d-4beb-8da4-e522c4dc52a9",
+   "links": [
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/ENG-CW-Tech-Info.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/GER-CW-Tech-Info-1.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/FRA-CW-Tech-Info.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    }
+   ]
+  },
+  {
+   "id": "a459074a-f2de-4931-9c4c-8bed0d890764",
+   "category_id": "0d8c1dfa-d9aa-4b9a-92cd-51a2fb27be51",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/hp-mg-tds.pdf",
+   "sort_order": 11,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "83fc112c-b96f-4bcd-b272-9f00732cf5d2",
+   "links": [
+    {
+     "url": "/assets/documents/hp-mg-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/09/ENG-HP-Marine-Grease.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/09/GER-HP-MG-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/FRA-HP-Marine-Grease-Tech-Info.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/09/ITA-HP-Marine-Grease-Tech-Info.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/09/CRO-HP-MG-Tech-Info.pdf",
+     "lang": "HR",
+     "label": "Hırvatça (HR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/NED-HP-MG-Tech-Info.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/09/ESP-HP-MG-Tech-Info.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    }
+   ]
+  },
+  {
+   "id": "ffdc3e55-0a7d-4c12-ade1-aabd0cb7e38a",
+   "category_id": "0d8c1dfa-d9aa-4b9a-92cd-51a2fb27be51",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - Macun",
+   "title_en": "Safety Data Sheet (SDS) - Paste",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/hp-mg-sds-paste.pdf",
+   "sort_order": 12,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "83fc112c-b96f-4bcd-b272-9f00732cf5d2",
+   "links": [
+    {
+     "url": "/assets/documents/hp-mg-sds-paste.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/ENG-MSDE-HPMG-Paste.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/GER-MSDE-HPMG-Paste.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/FRA-MSDE-HPMG-Paste.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/GRE-MSDE-HPMG-Paste.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/NED-MSDE-HPMG-Paste.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/ESP-MSDE-HPMG-Paste.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    }
+   ]
+  },
+  {
+   "id": "c28309b1-417d-4cb4-abb5-f2135a113abf",
+   "category_id": "0d8c1dfa-d9aa-4b9a-92cd-51a2fb27be51",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - Sprey",
+   "title_en": "Safety Data Sheet (SDS) - Spray",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/hp-mg-sds-spray.pdf",
+   "sort_order": 13,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "83fc112c-b96f-4bcd-b272-9f00732cf5d2",
+   "links": [
+    {
+     "url": "/assets/documents/hp-mg-sds-spray.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/ENG-MSDE-HPMG-Spray.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/GER-MSDS-HPMG-Spray.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/FRA-MSDE-HPMG-Spray.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/GRE-MSDE-HPMG-Spray.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/NED-MSDE-HPMG-Spray.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/07/ESP-MSDS-HPMG-Spray.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    }
+   ]
+  },
+  {
+   "id": "a18e8de7-1439-4e9a-9d04-7d6223faff95",
+   "category_id": "39d40140-c2bc-4395-aca9-41a7378e738d",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/fast-patch-tds.pdf",
+   "sort_order": 14,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "fa114c38-43c6-4828-8ff6-02a2368997c3",
+   "links": [
+    {
+     "url": "/assets/documents/fast-patch-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/ENG-FastPatch-TechInfo.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/GER-FastPatch-TechInfo.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/FRA-FastPatch-TechInfo.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    }
+   ]
+  },
+  {
+   "id": "80c164b1-8548-4334-b78a-d92a51d6a0dd",
+   "category_id": "39d40140-c2bc-4395-aca9-41a7378e738d",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - A Bileşeni",
+   "title_en": "Safety Data Sheet (SDS) - Component A",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/fast-patch-sds-a.pdf",
+   "sort_order": 15,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "fa114c38-43c6-4828-8ff6-02a2368997c3",
+   "links": [
+    {
+     "url": "/assets/documents/fast-patch-sds-a.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-FastPatch-A-ENG.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/MSDS-FastPatch-A-GER.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-FastPatch-A-FRA.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    }
+   ]
+  },
+  {
+   "id": "5797bfbe-5558-482b-b22f-f465c080e6cb",
+   "category_id": "39d40140-c2bc-4395-aca9-41a7378e738d",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - B Bileşeni",
+   "title_en": "Safety Data Sheet (SDS) - Component B",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/fast-patch-sds-b.pdf",
+   "sort_order": 16,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "fa114c38-43c6-4828-8ff6-02a2368997c3",
+   "links": [
+    {
+     "url": "/assets/documents/fast-patch-sds-b.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/MSDS-FastPAtch-B-ENG.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/MSDS-FastPatch-B-GER.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/MSDS-FastPatch-B-FRA.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    }
+   ]
+  },
+  {
+   "id": "37f7462b-deee-4086-b8d0-01777a0c0db1",
+   "category_id": "39d40140-c2bc-4395-aca9-41a7378e738d",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/fast-patch-light-tds.pdf",
+   "sort_order": 17,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "357b42c1-d1d3-4952-9fc3-a80d37b2bd14",
+   "links": [
+    {
+     "url": "/assets/documents/fast-patch-light-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/ENG-FastPatch-LIGHT-Tech-Info.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/GER-FastPatch-LIGHT-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/FRA-FastPatch-LIGHT-Tech-Info-.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    }
+   ]
+  },
+  {
+   "id": "1817ef10-a016-4fdf-a4dc-4bb4255ef605",
+   "category_id": "39d40140-c2bc-4395-aca9-41a7378e738d",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - A Bileşeni",
+   "title_en": "Safety Data Sheet (SDS) - Component A",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/fast-patch-light-sds-a.pdf",
+   "sort_order": 18,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "357b42c1-d1d3-4952-9fc3-a80d37b2bd14",
+   "links": [
+    {
+     "url": "/assets/documents/fast-patch-light-sds-a.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/MSDS-FastPatch-LIGHT-A-ENG.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/MSDS-FastPatch-LIGHT-A-GER-.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "07388089-4bc9-43b9-99a6-97d1d4689c17",
+   "category_id": "39d40140-c2bc-4395-aca9-41a7378e738d",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - B Bileşeni",
+   "title_en": "Safety Data Sheet (SDS) - Component B",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "https://www.tikal-online.de/wp-content/uploads/2025/10/MSDS-FastPatch-LIGHT-B-GER.pdf",
+   "sort_order": 19,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "357b42c1-d1d3-4952-9fc3-a80d37b2bd14",
+   "links": [
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/MSDS-FastPatch-LIGHT-B-GER.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "3e2c93b4-6fd5-4e80-9e9b-4808c36b3c86",
+   "category_id": "5794d1b7-fb96-4406-b0f6-6545e1712859",
+   "title_tr": "Ürün Broşürü",
+   "title_en": "Product Flyer",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikal-tef-gel-flyer.pdf",
+   "sort_order": 20,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "7b53d348-7cb6-4172-8d4a-34530cbc4cf6",
+   "links": [
+    {
+     "url": "/assets/documents/tikal-tef-gel-flyer.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/ENG-TefGel-Flyer.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/GER-TefGel-Flyer.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/FRA-TefGel-Flyer.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/07/SLO-TefGel-Flyer.pdf",
+     "lang": "SL",
+     "label": "Slovence (SL)"
+    }
+   ]
+  },
+  {
+   "id": "30ee9293-4823-4416-9592-b0280b69a4ca",
+   "category_id": "5794d1b7-fb96-4406-b0f6-6545e1712859",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikal-tef-gel-tds.pdf",
+   "sort_order": 21,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "7b53d348-7cb6-4172-8d4a-34530cbc4cf6",
+   "links": [
+    {
+     "url": "/assets/documents/tikal-tef-gel-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/ENG-TefGel-Tech-Info-1.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/GER-TefGel-Tech-Info-1.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "35086b66-e0c9-4792-bbde-05a6ab4c9822",
+   "category_id": "5794d1b7-fb96-4406-b0f6-6545e1712859",
+   "title_tr": "Güvenlik Bilgi Formu (SDS)",
+   "title_en": "Safety Data Sheet (SDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tikal-tef-gel-sds.pdf",
+   "sort_order": 22,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "7b53d348-7cb6-4172-8d4a-34530cbc4cf6",
+   "links": [
+    {
+     "url": "/assets/documents/tikal-tef-gel-sds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/ENG-MSDS-Tef-Gel.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/GER-MSDS-Tef-Gel.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/FRA-MSDS-Tef-Gel.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/GRE-MSDS-Tef-Gel.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/NED-MSDS-Tef-Gel.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/ESP-MSDS-Tef-Gel.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/ITA-MSDS-Tef-Gel.pdf",
+     "lang": "IT",
+     "label": "İtalyanca (IT)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/POR-MSDS-Tef-Gel.pdf",
+     "lang": "PT",
+     "label": "Portekizce (PT)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/POL-MSDS-Tef-Gel.pdf",
+     "lang": "PL",
+     "label": "Lehçe (PL)"
+    }
+   ]
+  },
+  {
+   "id": "75d34f3b-098b-4ee6-b7f8-ab310082f693",
+   "category_id": "5794d1b7-fb96-4406-b0f6-6545e1712859",
+   "title_tr": "Bağımsız Test Raporu",
+   "title_en": "Independent Test Report",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "https://www.tikal-online.de/wp-content/uploads/2018/09/Tikal-Tef-Gel-Report-ENG.pdf",
+   "sort_order": 23,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "7b53d348-7cb6-4172-8d4a-34530cbc4cf6",
+   "links": [
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/09/Tikal-Tef-Gel-Report-ENG.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/Tef-Gel-Prüfbericht-GER.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "17752e9d-d090-4347-816b-c34a6f93ddb0",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tsc-plus-tds.pdf",
+   "sort_order": 24,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "fb05aa81-b00e-4f50-9963-d4a9d38bf388",
+   "links": [
+    {
+     "url": "/assets/documents/tsc-plus-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/03/ENG-TSCplus-Tech-Info.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/03/GER-TSCplus-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/03/FRA-TSCplus-Tech-Info.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    }
+   ]
+  },
+  {
+   "id": "894e6321-42b2-453a-81a9-f9b822eaba1a",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Güvenlik Bilgi Formu (SDS)",
+   "title_en": "Safety Data Sheet (SDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tsc-plus-sds.pdf",
+   "sort_order": 25,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "fb05aa81-b00e-4f50-9963-d4a9d38bf388",
+   "links": [
+    {
+     "url": "/assets/documents/tsc-plus-sds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/06/ENG-TSCplus-MSDS..pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/06/GER-TSCplus-MSDS.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/06/FRA-TSCplus-MSDS..pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/06/GRE-TSCplus-MSDS.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/06/CRO-TSCplu-MSDS.pdf",
+     "lang": "HR",
+     "label": "Hırvatça (HR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/06/ESP-TSCplus-MSDS.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2024/01/POR-MSDS-TSCplus.pdf",
+     "lang": "PT",
+     "label": "Portekizce (PT)"
+    }
+   ]
+  },
+  {
+   "id": "44e2a9e0-1940-4036-a9d9-700a2cd43171",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Uygulama Kılavuzu",
+   "title_en": "Application Guide",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "https://www.tikal-online.de/wp-content/uploads/2018/08/Application-Guide-ENG-2026.pdf",
+   "sort_order": 26,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "fb05aa81-b00e-4f50-9963-d4a9d38bf388",
+   "links": [
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/Application-Guide-ENG-2026.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/06/Application-Guide-GER-2026.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/Application-Guide-CRO-2026.pdf",
+     "lang": "HR",
+     "label": "Hırvatça (HR)"
+    }
+   ]
+  },
+  {
+   "id": "f638164d-2c50-4866-b7d0-376dfa8b42e9",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tlb-flex-tds.pdf",
+   "sort_order": 27,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "dfdac8ea-7c68-415a-824c-cf2a61d64276",
+   "links": [
+    {
+     "url": "/assets/documents/tlb-flex-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/ENG-TLB-Flex-Tech-Info.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/02/GER-TLB-Flex-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "b3a797b3-f47c-45f2-939f-437f8b214727",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Güvenlik Bilgi Formu (SDS)",
+   "title_en": "Safety Data Sheet (SDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tlb-flex-sds.pdf",
+   "sort_order": 28,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "dfdac8ea-7c68-415a-824c-cf2a61d64276",
+   "links": [
+    {
+     "url": "/assets/documents/tlb-flex-sds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/ENG-MSDS-TLBFlex.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/GER-MSDS-TLBFlex-1.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/FRA-MSDS-TLBFlex-1.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/GRE-MSDS-TLBFlex-1.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/CRO-MSDS-TLBFlex.pdf",
+     "lang": "HR",
+     "label": "Hırvatça (HR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/ESP-MSDS-TLBFlex.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    }
+   ]
+  },
+  {
+   "id": "7003c05b-82cb-4e38-b471-f97082f2da0f",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/synteak-activator-tds.pdf",
+   "sort_order": 29,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "45d80070-184b-403f-bfaf-547ac378bee1",
+   "links": [
+    {
+     "url": "/assets/documents/synteak-activator-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/ENG-SynteakActivator-TechInfo.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/GER-SynteakActivator-TechInfo.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/FRA-SynteakActivator-TechInfo.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/GRE-SynteakActivator-TechInfo.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/CRO-SynteakActivator-TechInfo.pdf",
+     "lang": "HR",
+     "label": "Hırvatça (HR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/NED-SynteakActivator-TechInfo.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    }
+   ]
+  },
+  {
+   "id": "4ff55ed5-bb03-4f43-b787-4a51fb12d139",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "TSC plus - Garanti Belgesi",
+   "title_en": "TSC plus - Warranty Certificate",
+   "note_tr": null,
+   "note_en": null,
+   "file_url": "/assets/documents/tsc-plus-warranty.pdf",
+   "sort_order": 30,
+   "created_at": "2026-08-31T18:33:34.5383+00:00",
+   "updated_at": "2026-08-31T18:33:34.5383+00:00",
+   "product_id": "fb05aa81-b00e-4f50-9963-d4a9d38bf388",
+   "links": [
+    {
+     "url": "/assets/documents/tsc-plus-warranty.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    }
+   ]
+  },
+  {
+   "id": "92aaeecc-268e-47ad-8219-d7aedf59a52a",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Güvenlik Bilgi Formu (SDS)",
+   "title_en": "Safety Data Sheet (SDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/synteak-activator-sds.pdf",
+   "sort_order": 30,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "45d80070-184b-403f-bfaf-547ac378bee1",
+   "links": [
+    {
+     "url": "/assets/documents/synteak-activator-sds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/ENG-SynteakActivator-MSDS.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/GER-SynteakActivator-MSDS.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/FRA-SynteakActivator-MSDS.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/GRE-SynteakActivator-MSDS.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/CRO-SynteakActivator-MSDS.pdf",
+     "lang": "HR",
+     "label": "Hırvatça (HR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/03/ESP-SynteakActivator-MSDS.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    }
+   ]
+  },
+  {
+   "id": "d9704193-ab58-4608-ba32-8fd9793be24a",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/cork-teak-protect-tds.pdf",
+   "sort_order": 31,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "e4dc44d5-899f-4bce-8797-a2c9a4af7f70",
+   "links": [
+    {
+     "url": "/assets/documents/cork-teak-protect-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/ENG-CorkProtect-Tech-Info.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/10/GER-CorkProtect-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "5c5e8de8-7a59-40d1-9c30-3d839a803d9c",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Güvenlik Bilgi Formu (SDS)",
+   "title_en": "Safety Data Sheet (SDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/cork-teak-protect-sds.pdf",
+   "sort_order": 32,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "e4dc44d5-899f-4bce-8797-a2c9a4af7f70",
+   "links": [
+    {
+     "url": "/assets/documents/cork-teak-protect-sds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/12/ENG-CorkProtect-MSDS.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/12/GER-CorkProtect-MSDS.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2023/12/FRA-CorkProtect-MSDS.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    }
+   ]
+  },
+  {
+   "id": "fac529fe-0910-469f-a9cb-8b1c6723b991",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/teak-cleaner-tds.pdf",
+   "sort_order": 33,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "bbbba23a-68b6-42cf-97b8-3c5b9882d964",
+   "links": [
+    {
+     "url": "/assets/documents/teak-cleaner-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/05/ENG-Teak-Cleaner-Liquid-and-Powder-Tech-Info-1.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2026/05/GER-Teak-Cleaner-Liquid-und-Powder-Tech-Info.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  },
+  {
+   "id": "9837cdfb-3e48-4386-a18c-f96a8490837e",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - Sıvı",
+   "title_en": "Safety Data Sheet (SDS) - Liquid",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/teak-cleaner-sds-liquid.pdf",
+   "sort_order": 34,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "bbbba23a-68b6-42cf-97b8-3c5b9882d964",
+   "links": [
+    {
+     "url": "/assets/documents/teak-cleaner-sds-liquid.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Liquid-ENG.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Liquid-GER.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Liquid-FRA.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Liquid-GRE.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Liquid-NED.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Liquid-ESP.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Liquid-ITA.pdf",
+     "lang": "IT",
+     "label": "İtalyanca (IT)"
+    }
+   ]
+  },
+  {
+   "id": "b2ce13d1-817a-4611-8e5e-4b661463227c",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - Toz",
+   "title_en": "Safety Data Sheet (SDS) - Powder",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/teak-cleaner-sds-powder.pdf",
+   "sort_order": 35,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "bbbba23a-68b6-42cf-97b8-3c5b9882d964",
+   "links": [
+    {
+     "url": "/assets/documents/teak-cleaner-sds-powder.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Powder-ENG.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Powder-GER.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Powder-FRA.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Powder-GRE.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Powder-NED.pdf",
+     "lang": "NL",
+     "label": "Hollandaca (NL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2025/11/MSDS-TeakCleaner-Powder-ITA.pdf",
+     "lang": "IT",
+     "label": "İtalyanca (IT)"
+    }
+   ]
+  },
+  {
+   "id": "bbc2b2f2-ad7c-45b6-a52a-3a947b8c232c",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - A Bileşeni",
+   "title_en": "Safety Data Sheet (SDS) - Component A",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tlb-pox-sds-a.pdf",
+   "sort_order": 36,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "1051228f-69ce-451d-9212-49ffd1af210d",
+   "links": [
+    {
+     "url": "/assets/documents/tlb-pox-sds-a.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/ENG-TLBPox-A-MSDS.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/GER-TLBPox-A-MSDS.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/FRA-TLBPox-A-MSDS.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/GRE-TLBPox-A-MSDS.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/CRO-TLBPox-A-MSDS.pdf",
+     "lang": "HR",
+     "label": "Hırvatça (HR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/ESP-TLBPox-A-MSDS.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    }
+   ]
+  },
+  {
+   "id": "71f94360-3eb8-4d8f-9136-2826f9190afc",
+   "category_id": "b254c4e6-47bf-4c29-b4e3-9366cef3d5ab",
+   "title_tr": "Güvenlik Bilgi Formu (SDS) - B Bileşeni",
+   "title_en": "Safety Data Sheet (SDS) - Component B",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/tlb-pox-sds-b.pdf",
+   "sort_order": 37,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "1051228f-69ce-451d-9212-49ffd1af210d",
+   "links": [
+    {
+     "url": "/assets/documents/tlb-pox-sds-b.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/ENG-TLBPox-B-MSDS.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/GER-TLBPox-B-MSDS.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/FRA-TLBPox-B-MSDS.pdf",
+     "lang": "FR",
+     "label": "Fransızca (FR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/GRE-TLBPox-B-MSDS.pdf",
+     "lang": "EL",
+     "label": "Yunanca (EL)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/CRO-TLBPox-B-MSDS.pdf",
+     "lang": "HR",
+     "label": "Hırvatça (HR)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2022/09/ESP-TLBPox-B-MSDS.pdf",
+     "lang": "ES",
+     "label": "İspanyolca (ES)"
+    }
+   ]
+  },
+  {
+   "id": "8c15447d-1b54-4a47-a3fe-f0a525e6246f",
+   "category_id": "1857103d-465e-46b4-83b1-03397ffdcbda",
+   "title_tr": "Teknik Bilgi Formu (TDS)",
+   "title_en": "Technical Data Sheet (TDS)",
+   "note_tr": "Tikal Marine Systems resmi belgesi",
+   "note_en": "Official Tikal Marine Systems document",
+   "file_url": "/assets/documents/magic-clean-tds.pdf",
+   "sort_order": 38,
+   "created_at": "2026-08-31T21:32:58.414317+00:00",
+   "updated_at": "2026-08-31T21:32:58.414317+00:00",
+   "product_id": "1239c332-cdd5-41f0-bc74-a5ff5d76a76e",
+   "links": [
+    {
+     "url": "/assets/documents/magic-clean-tds.pdf",
+     "lang": "LOCAL",
+     "label": "Sitemizden İndir (PDF)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/TI-MagicClean-ENG.pdf",
+     "lang": "EN",
+     "label": "İngilizce (EN)"
+    },
+    {
+     "url": "https://www.tikal-online.de/wp-content/uploads/2018/08/TI-MC-GER.pdf",
+     "lang": "DE",
+     "label": "Almanca (DE)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,83 +1,34 @@
 /* =========================================================
    MF NAUTIC TURKEY — render-products.js
-   Kategori sayfalarındaki ürün kartlarını Supabase'den canlı
-   olarak çeker ve basar. Admin panelinden yapılan değişiklikler
-   sitede anında (deploy gerekmeden) görünür.
+   Kategori sayfalarındaki ürünler derlemede HTML'e yazılır.
+   Bu dosya sayfayı Supabase'deki güncel veriyle tazeler; Supabase'e
+   ulaşılamazsa ya da boş dönerse sayfadaki ürünlere dokunmaz.
    ========================================================= */
 (function () {
-  var LOADING_TR = "Ürünler yükleniyor...";
-  var LOADING_EN = "Loading products...";
-  var EMPTY_TR = "Bu kategoride henüz ürün eklenmedi.";
-  var EMPTY_EN = "No products in this category yet.";
-
-  var cache = null; // ürün listesi, dil değişince yeniden basmak için saklanır
-
-  function cardHtml(p, basePath) {
-    var title = MF.pick(p, "title");
-    var summary = MF.pick(p, "summary");
-    var tag = MF.pick(p, "tag");
-    var lang = MF.getLang();
-    var infoLabel = lang === "en" ? "Request Info" : "Bilgi İste";
-    var moreLabel = lang === "en" ? "Details" : "Detayları Gör";
-    var waText = (lang === "en" ? "Hello, I would like information about " : "Merhaba, ") +
-      (lang === "en" ? title + "." : title + " hakkında bilgi almak istiyorum.");
-    var detailHref = basePath + "urun.html?slug=" + encodeURIComponent(p.slug);
-    var tagHtml = tag ? '<span class="tag-badge" style="margin-bottom:10px">' + MF.escapeHtml(tag) + "</span>" : "";
-    var mediaInner = p.image_url
-      ? '<img src="' + MF.escapeHtml(p.image_url) + '" alt="' + MF.escapeHtml(title) + '" loading="lazy">'
-      : MF.icon(p.icon);
-    return (
-      '<div class="prod-card">' +
-      '<a href="' + detailHref + '" class="prod-media" aria-label="' + MF.escapeHtml(title) + '">' + mediaInner + "</a>" +
-      '<div class="prod-body">' +
-      tagHtml +
-      '<h3><a href="' + detailHref + '" style="color:inherit;text-decoration:none">' + MF.escapeHtml(title) + "</a></h3>" +
-      "<p>" + MF.escapeHtml(summary) + "</p>" +
-      '<div class="prod-foot">' +
-      '<a href="' + detailHref + '">' + moreLabel + MF.icon("arrow-right") + "</a>" +
-      '<a href="' + basePath + "iletisim.html?subject=urun&msg=" + encodeURIComponent(waText) + '" class="wa-link">' + infoLabel + "</a>" +
-      "</div></div></div>"
-    );
-  }
-
-  function render(container, products) {
-    var basePath = container.getAttribute("data-base") || "";
-    if (!products || !products.length) {
-      var lang = MF.getLang();
-      container.innerHTML = '<p class="form-note">' + (lang === "en" ? EMPTY_EN : EMPTY_TR) + "</p>";
-      return;
-    }
-    container.innerHTML = products.map(function (p) { return cardHtml(p, basePath); }).join("");
-  }
-
-  async function init() {
+  document.addEventListener("DOMContentLoaded", async function () {
     var container = document.getElementById("prod-grid");
     if (!container) return;
-    var catSlug = container.getAttribute("data-cat-slug");
-    var lang = MF.getLang();
-    container.innerHTML = '<div class="form-note">' + (lang === "en" ? LOADING_EN : LOADING_TR) + "</div>";
+    var data = MFProducts.embedded() || {};
+    var products = data.products || [];
+    var pages = data.pages || {};
 
-    var products;
-    if (catSlug === "*") {
-      products = await MF.getAllProducts();
-    } else {
-      products = await MF.getProductsByCategorySlug(catSlug);
+    function render() {
+      var lang = MF.getLang();
+      container.innerHTML = products.length
+        ? products.map(function (p) { return MFProducts.card(p, lang, pages); }).join("")
+        : '<p class="form-note">' + (lang === "en" ? "No products in this category yet." : "Bu kategoride henüz ürün eklenmedi.") + "</p>";
     }
-    cache = products;
-    render(container, products);
-  }
 
-  // Dil değiştirildiğinde kartları yeniden bas (site.js kendi çevirisini uygular,
-  // biz de dinamik içeriği güncelleriz)
-  document.addEventListener("DOMContentLoaded", function () {
-    init();
+    if (products.length && MF.getLang() !== "tr") render();
     document.querySelectorAll(".lang-switch button").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var container = document.getElementById("prod-grid");
-        if (container && cache) {
-          setTimeout(function () { render(container, cache); }, 0);
-        }
-      });
+      btn.addEventListener("click", function () { setTimeout(render, 0); });
     });
+
+    var live = [];
+    try {
+      live = await MF.getProductsByCategorySlug(container.getAttribute("data-cat-slug"));
+    } catch (e) { console.error("[MF] Canlı ürünler alınamadı:", e); }
+    if (live.length) products = live;
+    if (live.length || !products.length) render();
   });
 })();

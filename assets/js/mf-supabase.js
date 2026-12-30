@@ -88,8 +88,8 @@
   async function getDocuments() {
     var sb = client();
     if (!sb) return [];
-    // Genel döküman listesi: TÜM dökümanlar (kategori bazlı + ürüne özel + genel
-    // katalog vb.) — ilgili ürüne ait tüm dillerdeki dökümanlar burada, kategorisi
+    // Genel doküman listesi: TÜM dokümanlar (kategori bazlı + ürüne özel + genel
+    // katalog vb.) — ilgili ürüne ait tüm dillerdeki dokümanlar burada, kategorisi
     // altında, tüm dil linkleriyle birlikte indirilebilir olarak gösterilir.
     var res = await sb.from("documents").select("*, categories(slug, title_tr, title_en, icon, sort_order)").order("sort_order");
     if (res.error) { console.error(res.error); return []; }
@@ -299,6 +299,7 @@
   }
 
   global.MF = {
+    config: { url: SUPABASE_URL, key: SUPABASE_KEY },
     client: client,
     icon: icon,
     getCategories: getCategories,

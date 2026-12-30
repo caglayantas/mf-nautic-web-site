@@ -20,6 +20,7 @@
       "nav.references": "Referanslarımız",
       "nav.dealers": "Bayilerimiz",
       "nav.about": "Hakkımızda",
+      "nav.faq": "SSS",
       "nav.contact": "İletişim",
       "topbar.phone": "+90 541 455 80 05",
       "topbar.email": "levent@mf-nautic.com",
@@ -30,11 +31,12 @@
       "footer.products": "Ürün Kategorileri",
       "footer.company": "Kurumsal",
       "footer.company.about": "Hakkımızda",
-      "footer.company.docs": "Teknik Dökümanlar",
+      "footer.company.docs": "Teknik Dokümanlar",
       "footer.company.catalogs": "Kataloglar",
       "footer.company.references": "Referanslarımız",
       "footer.company.dealers": "Bayilik Başvurusu",
       "footer.company.dealersmap": "Bayilerimiz",
+      "footer.company.faq": "Sıkça Sorulan Sorular",
       "footer.company.contact": "İletişim",
       "footer.contact.title": "İletişim",
       "footer.rights": "Tüm hakları saklıdır.",
@@ -59,6 +61,7 @@
       "nav.references": "Our References",
       "nav.dealers": "Our Dealers",
       "nav.about": "About Us",
+      "nav.faq": "FAQ",
       "nav.contact": "Contact",
       "topbar.phone": "+90 541 455 80 05",
       "topbar.email": "levent@mf-nautic.com",
@@ -74,6 +77,7 @@
       "footer.company.references": "Our References",
       "footer.company.dealers": "Become a Dealer",
       "footer.company.dealersmap": "Our Dealers",
+      "footer.company.faq": "Frequently Asked Questions",
       "footer.company.contact": "Contact",
       "footer.contact.title": "Contact",
       "footer.rights": "All rights reserved.",
@@ -87,6 +91,7 @@
   };
 
   var LANG_KEY = "mf_lang";
+  var SITE_ORIGIN = "https://www.mfnautic.com";
 
   function getLang(){
     return localStorage.getItem(LANG_KEY) || "tr";
@@ -141,11 +146,13 @@
     var nav = document.querySelector(".main-nav");
     if (!burger || !nav) return;
     burger.addEventListener("click", function(){
-      nav.classList.toggle("open");
+      var isOpen = nav.classList.toggle("open");
+      burger.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      document.body.classList.toggle("nav-open", isOpen);
     });
     document.querySelectorAll(".main-nav li.has-dropdown > a.nav-link").forEach(function(link){
       link.addEventListener("click", function(e){
-        if (window.innerWidth <= 760){
+        if (window.getComputedStyle(burger).display !== "none"){
           e.preventDefault();
           link.parentElement.classList.toggle("open");
         }
@@ -436,7 +443,7 @@
         "@type": "ListItem",
         "position": position++,
         "name": a.textContent.trim(),
-        "item": a.href
+        "item": a.href.replace(window.location.origin, SITE_ORIGIN)
       });
     });
     var current = crumb.querySelector(".current");
@@ -445,7 +452,7 @@
         "@type": "ListItem",
         "position": position++,
         "name": current.textContent.trim(),
-        "item": window.location.origin + window.location.pathname
+        "item": SITE_ORIGIN + window.location.pathname
       });
     }
     if (items.length < 2) return;

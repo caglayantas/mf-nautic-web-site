@@ -1,5 +1,8 @@
 {
-  "rewrites": [
-    { "source": "/sitemap.xml", "destination": "/api/sitemap" }
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node scripts/build.js",
+  "outputDirectory": "dist",
+  "crons": [
+    { "path": "/api/supabase-ping", "schedule": "17 4 * * *" }
   ]
 }
