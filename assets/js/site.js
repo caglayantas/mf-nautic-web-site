@@ -406,7 +406,7 @@
 
   /* ---------------- FAQ accordion ---------------- */
   function initFaq(){
-    document.querySelectorAll(".faq-q").forEach(function(q){
+    document.querySelectorAll("div.faq-item .faq-q").forEach(function(q){
       q.addEventListener("click", function(){
         var item = q.closest(".faq-item");
         var wasOpen = item.classList.contains("open");

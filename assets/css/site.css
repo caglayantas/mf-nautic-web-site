@@ -596,6 +596,13 @@ p{ margin:0 0 1em; color: var(--slate); }
 .faq-a{ max-height:0; overflow:hidden; transition: max-height .25s ease; }
 .faq-item.open .faq-a{ max-height:240px; }
 .faq-a p{ padding: 0 22px 20px; margin:0; font-size:14.5px; }
+.faq-list{ max-width:868px; }
+.faq-list h2{ font-size:22px; margin-bottom:18px; }
+summary.faq-q{ list-style:none; gap:14px; }
+summary.faq-q::-webkit-details-marker{ display:none; }
+details.faq-item .faq-a{ max-height:none; }
+details.faq-item[open] .faq-q svg{ transform: rotate(45deg); color: var(--accent); }
+.faq-a a{ color: var(--accent); font-weight:600; text-decoration:underline; }
 
 /* ---------- Footer ---------- */
 .site-footer{ background: var(--dark); color: rgba(255,255,255,.62); padding-top:64px; }
