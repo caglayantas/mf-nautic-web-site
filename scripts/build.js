@@ -13,6 +13,7 @@
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
+const { catalogUrls } = require("./catalog.js");
 
 const ROOT = path.join(__dirname, "..");
 const DIST = path.join(ROOT, "dist");
@@ -56,11 +57,8 @@ function validate(d) {
 
 async function fromSupabase() {
   const headers = { apikey: MF.config.key };
-  const rest = MF.config.url + "/rest/v1/";
-  const [products, documents] = await Promise.all([
-    getJson(rest + "products?select=*,categories(slug,title_tr,title_en)&published=eq.true&order=sort_order,slug", headers),
-    getJson(rest + "documents?select=*&product_id=not.is.null&order=sort_order,id", headers)
-  ]);
+  const urls = catalogUrls(MF.config.url);
+  const [products, documents] = await Promise.all([getJson(urls.products, headers), getJson(urls.documents, headers)]);
   return validate({ products, documents });
 }
 

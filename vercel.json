@@ -3,6 +3,7 @@
   "buildCommand": "node scripts/build.js",
   "outputDirectory": "dist",
   "crons": [
-    { "path": "/api/supabase-ping", "schedule": "17 4 * * *" }
+    { "path": "/api/supabase-ping", "schedule": "17 4 * * *" },
+    { "path": "/api/nightly-rebuild", "schedule": "23 23 * * *" }
   ]
 }
